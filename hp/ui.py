@@ -12,6 +12,8 @@ from pathlib import Path
 import plotly.graph_objects as go
 import streamlit as st
 
+from hp.compare import usd
+
 ROOT = Path(__file__).resolve().parent.parent
 RES = ROOT / "results"
 TYPES = ("comparison_query", "inference_query", "temporal_query", "null_query")
@@ -39,8 +41,9 @@ data = {s: load(s, sample) for s in ("rag", "graphrag", "agent")}
 data = {s: v for s, v in data.items() if v}
 
 st.title("The graph picks the evidence. Code decides what it can. The model writes one answer.")
-st.caption("MultiHop-RAG news benchmark · HydraDB 0.5.0 + SelfGraph 0.3.0 · gemini-3.1-flash-lite for every "
-           "system · strict exact-match scoring, no LLM judge")
+MODEL_OF = {"eval": "gemini-3.5-flash-lite", "dev": "gemini-3.1-flash-lite (where the prompt was tuned)"}
+st.caption(f"MultiHop-RAG news benchmark · HydraDB 0.5.0 + SelfGraph 0.3.0 · {MODEL_OF.get(sample, '')}, the same "
+           "for every system · strict exact-match scoring, no LLM judge")
 
 # ---- how it scored ----
 st.header("How it scored")
@@ -88,7 +91,7 @@ for step in r["trace"]:
     elif name == "refuse":
         st.markdown(f"**refused in code:** {step['reason']} — `{step['names']}` · no model call")
 st.markdown(f"**composer:** {r.get('reasoning', '')}")
-st.caption(f"graph {r['graph_ms']:.0f} ms · model {r['llm_s']:.2f} s · ${r['usd']:.5f} · "
+st.caption(f"graph {r['graph_ms']:.0f} ms · model {r['llm_s']:.2f} s · ${usd(r):.5f} · "
            f"cited {r.get('citations', [])}")
 
 # ---- where the time goes ----

@@ -76,9 +76,10 @@ And one I didn't choose. I tuned on `gemini-3.1-flash-lite`, and the eval starte
 ## Reproduce it
 
 ```
-git clone … && cd … && make setup && make eval
+git clone https://github.com/antcybersec/hydradb-graphrag && cd hydradb-graphrag
+make setup && make data && make index && make graph && make eval
 ```
 
 The LLM cache ships with the repo, so `make eval` reruns every number for $0 with no API key. I checked: a fresh clone with no `.env` rebuilt the embeddings and the graph from scratch, and all 1,498 answers came back identical. Only the timings moved. `FRESH=1 make eval` asks the model again.
 
-*Repo · answer files · report · failed runs: [links]*
+*[Repo](https://github.com/antcybersec/hydradb-graphrag) · [the report](https://github.com/antcybersec/hydradb-graphrag/blob/main/results/report_eval.md) · [every answer, with its trace](https://github.com/antcybersec/hydradb-graphrag/tree/main/results) · [the failed runs](https://github.com/antcybersec/hydradb-graphrag/tree/main/results/runs) · [who would pay for it](https://github.com/antcybersec/hydradb-graphrag/blob/main/docs/gtm.md)*

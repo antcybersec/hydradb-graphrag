@@ -173,5 +173,5 @@ hp/          the agent and everything shared: corpus, llm, embed, graph build, c
 baselines/   rag and graphrag; imports the agent's composer, never copies it
 scripts/     db.sh (start/stop HydraDB), download, smoke test
 tests/       unit tests for everything that runs in code
-docs/        go-to-market, write-up
+docs/        gtm.md (who pays), x-article.md + x-post.md (write-up), demo-script.md, submission.md
 ```
