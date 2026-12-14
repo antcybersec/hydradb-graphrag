@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The question names an 'Insidesport' article, but no evidence is provided from that publisher.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3292, "out": 45, "usd": 0.0011001, "latency_s": 0.699, "model": "gemini-3.5-flash-lite"}}

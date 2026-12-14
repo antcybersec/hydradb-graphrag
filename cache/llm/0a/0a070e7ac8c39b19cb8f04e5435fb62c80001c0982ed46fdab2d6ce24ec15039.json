@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The HNI article explicitly advises considering the past track record and management team, which contradicts the premise that it suggests ignoring them.\",\n  \"answer\": \"No\",\n  \"citations\": [\n    \"a0252:c08\"\n  ]\n}", "usage": {"in": 3547, "out": 65, "usd": 0.0012266, "latency_s": 0.959, "model": "gemini-3.5-flash-lite"}}

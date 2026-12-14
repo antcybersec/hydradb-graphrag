@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence does not contain any information about Stephen G. Wozniak or his university attendance.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3251, "out": 45, "usd": 0.00088025, "latency_s": 1.256, "model": "gemini-3.1-flash-lite"}}

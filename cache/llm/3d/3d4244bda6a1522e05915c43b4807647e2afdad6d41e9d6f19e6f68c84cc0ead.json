@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The evidence from TechCrunch discusses Sam Bankman-Fried and his trial for fraud and conspiracy.\",\n  \"answer\": \"Sam Bankman-Fried\",\n  \"citations\": [\n    \"a0009:c05\"\n  ]\n}", "usage": {"in": 3452, "out": 63, "usd": 0.0011930999999999999, "latency_s": 1.138, "model": "gemini-3.5-flash-lite"}}

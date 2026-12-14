@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"Insufficient information. No evidence was provided from The Age regarding Google's manipulation of search to maximize ad revenue.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3256, "out": 48, "usd": 0.0008860000000000001, "latency_s": 1.216, "model": "gemini-3.1-flash-lite"}}

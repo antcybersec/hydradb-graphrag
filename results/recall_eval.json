@@ -1,0 +1,11322 @@
+{
+ "graphrag": {
+  "system": "graphrag",
+  "n": 300,
+  "recall_mean": 0.5026,
+  "all_gold_found": 0.2044,
+  "by_type": {
+   "comparison_query": {
+    "recall": 0.62,
+    "all_gold_found": 0.32,
+    "n": 75
+   },
+   "inference_query": {
+    "recall": 0.3967,
+    "all_gold_found": 0.0533,
+    "n": 75
+   },
+   "temporal_query": {
+    "recall": 0.4911,
+    "all_gold_found": 0.24,
+    "n": 75
+   }
+  },
+  "refusal_rate": {
+   "comparison_query": 0,
+   "inference_query": 0,
+   "null_query": 0,
+   "temporal_query": 0
+  },
+  "graph_ms_mean": 15402.4,
+  "select_ms_p50": 15709.6,
+  "rows": [
+   {
+    "qid": "q0008",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0047",
+     "a0048",
+     "a0160"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0009",
+    "type": "inference_query",
+    "recall": 0.0,
+    "articles": [
+     "a0115"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0023",
+    "type": "temporal_query",
+    "recall": 0.0,
+    "articles": [
+     "a0018"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0026",
+    "type": "temporal_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0033",
+     "a0237",
+     "a0355"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0048",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0248",
+     "a0298",
+     "a0410",
+     "a0503"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0059",
+    "type": "comparison_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0287",
+     "a0355"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0069",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0090",
+     "a0091",
+     "a0600"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0074",
+    "type": "inference_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0297",
+     "a0543"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0078",
+    "type": "inference_query",
+    "recall": 0.25,
+    "articles": [
+     "a0009",
+     "a0121",
+     "a0305"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0081",
+    "type": "temporal_query",
+    "recall": 0.0,
+    "articles": [
+     "a0062",
+     "a0079",
+     "a0202"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0084",
+    "type": "temporal_query",
+    "recall": 0.5,
+    "articles": [
+     "a0144"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0107",
+    "type": "inference_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0014",
+     "a0033",
+     "a0237"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0114",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0097",
+     "a0182",
+     "a0456"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0121",
+    "type": "inference_query",
+    "recall": 0.25,
+    "articles": [
+     "a0236",
+     "a0520",
+     "a0576"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0125",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0136",
+     "a0156"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0134",
+    "type": "inference_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0332",
+     "a0516"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0136",
+    "type": "inference_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0275",
+     "a0394"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0150",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0001",
+     "a0033",
+     "a0537"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0160",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0075",
+     "a0199",
+     "a0537"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0169",
+    "type": "temporal_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0033",
+     "a0126"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0175",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0154",
+     "a0258",
+     "a0433"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0176",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0299",
+     "a0355"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0181",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0014",
+     "a0015",
+     "a0237"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0205",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0024",
+     "a0212",
+     "a0239"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0208",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0033",
+     "a0215",
+     "a0536"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0213",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0059",
+     "a0115",
+     "a0536"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0225",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0043",
+     "a0078",
+     "a0415"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0227",
+    "type": "temporal_query",
+    "recall": 0.0,
+    "articles": [
+     "a0025",
+     "a0111",
+     "a0217"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0240",
+    "type": "temporal_query",
+    "recall": 0.5,
+    "articles": [
+     "a0202"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0243",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0158"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0244",
+    "type": "comparison_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0146",
+     "a0149"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0245",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0288",
+     "a0414"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0262",
+    "type": "inference_query",
+    "recall": 0.0,
+    "articles": [
+     "a0048",
+     "a0160",
+     "a0380"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0263",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0252",
+     "a0253",
+     "a0581"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0267",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0248",
+     "a0485"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0270",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0033",
+     "a0162"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0274",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0010",
+     "a0031",
+     "a0086"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0287",
+    "type": "temporal_query",
+    "recall": 0.0,
+    "articles": [
+     "a0028",
+     "a0074",
+     "a0479"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0294",
+    "type": "comparison_query",
+    "recall": 0.0,
+    "articles": [
+     "a0018"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0298",
+    "type": "comparison_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0011",
+     "a0226",
+     "a0293"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0302",
+    "type": "comparison_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0086"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0305",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0521",
+     "a0527"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0307",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0208",
+     "a0209",
+     "a0210"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0308",
+    "type": "temporal_query",
+    "recall": 0.0,
+    "articles": [
+     "a0089",
+     "a0166",
+     "a0315"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0332",
+    "type": "inference_query",
+    "recall": 0.25,
+    "articles": [
+     "a0009",
+     "a0226"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0334",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0215"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0350",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0257",
+     "a0349",
+     "a0480"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0374",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0024",
+     "a0248"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0380",
+    "type": "temporal_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0033",
+     "a0237",
+     "a0355"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0388",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0486",
+     "a0532",
+     "a0602"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0403",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0005"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0416",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0136",
+     "a0269"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0422",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0010",
+     "a0053",
+     "a0226"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0425",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0208",
+     "a0209",
+     "a0244"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0433",
+    "type": "comparison_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0031",
+     "a0086",
+     "a0226"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0439",
+    "type": "comparison_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0010",
+     "a0031",
+     "a0121"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0441",
+    "type": "inference_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0237"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0451",
+    "type": "temporal_query",
+    "recall": 0.0,
+    "articles": [
+     "a0534"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0456",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0048",
+     "a0191"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0460",
+    "type": "inference_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0018",
+     "a0045",
+     "a0295"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0461",
+    "type": "temporal_query",
+    "recall": 0.0,
+    "articles": [
+     "a0028",
+     "a0074",
+     "a0479"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0469",
+    "type": "inference_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0033",
+     "a0048",
+     "a0507"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0479",
+    "type": "inference_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0117",
+     "a0415",
+     "a0516"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0481",
+    "type": "inference_query",
+    "recall": 0.25,
+    "articles": [
+     "a0061",
+     "a0207"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0491",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0216",
+     "a0537"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0492",
+    "type": "inference_query",
+    "recall": 0.0,
+    "articles": [
+     "a0164",
+     "a0226",
+     "a0374"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0494",
+    "type": "inference_query",
+    "recall": 1.0,
+    "articles": [
+     "a0547",
+     "a0548"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0497",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0074",
+     "a0111",
+     "a0503"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0502",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0011",
+     "a0530",
+     "a0536"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0506",
+    "type": "inference_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0170",
+     "a0287"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0508",
+    "type": "temporal_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0011",
+     "a0031"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0510",
+    "type": "inference_query",
+    "recall": 0.25,
+    "articles": [
+     "a0175",
+     "a0226",
+     "a0366"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0511",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0191"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0521",
+    "type": "inference_query",
+    "recall": 0.25,
+    "articles": [
+     "a0048"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0544",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0033",
+     "a0237",
+     "a0248"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0559",
+    "type": "temporal_query",
+    "recall": 0.0,
+    "articles": [
+     "a0162",
+     "a0226",
+     "a0293"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0582",
+    "type": "temporal_query",
+    "recall": 0.5,
+    "articles": [
+     "a0079",
+     "a0180"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0585",
+    "type": "inference_query",
+    "recall": 0.25,
+    "articles": [
+     "a0521"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0600",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0239",
+     "a0427"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0601",
+    "type": "temporal_query",
+    "recall": 0.5,
+    "articles": [
+     "a0204",
+     "a0315",
+     "a0438"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0608",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0307"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0610",
+    "type": "temporal_query",
+    "recall": 0.5,
+    "articles": [
+     "a0169",
+     "a0524"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0617",
+    "type": "inference_query",
+    "recall": 0.0,
+    "articles": [
+     "a0018",
+     "a0021"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0625",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0015",
+     "a0049",
+     "a0599"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0628",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0037",
+     "a0145",
+     "a0149"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0633",
+    "type": "temporal_query",
+    "recall": 0.5,
+    "articles": [
+     "a0363"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0634",
+    "type": "temporal_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0010",
+     "a0031"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0638",
+    "type": "comparison_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0033",
+     "a0127"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0647",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0033",
+     "a0263"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0651",
+    "type": "inference_query",
+    "recall": 0.0,
+    "articles": [
+     "a0381",
+     "a0495",
+     "a0507"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0652",
+    "type": "temporal_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0169",
+     "a0354"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0653",
+    "type": "inference_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0042"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0659",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0541",
+     "a0543"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0680",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0415",
+     "a0441"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0683",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0125",
+     "a0248",
+     "a0503"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0685",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0076",
+     "a0377",
+     "a0416"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0687",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0099",
+     "a0481",
+     "a0521"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0689",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0218",
+     "a0410",
+     "a0442"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0699",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0079",
+     "a0258"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0702",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0079",
+     "a0119",
+     "a0378"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0707",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0071",
+     "a0522"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0709",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0024",
+     "a0140",
+     "a0153"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0722",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0072",
+     "a0207"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0727",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0505",
+     "a0506"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0736",
+    "type": "temporal_query",
+    "recall": 0.0,
+    "articles": [
+     "a0083",
+     "a0226"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0744",
+    "type": "temporal_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0010",
+     "a0031"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0761",
+    "type": "inference_query",
+    "recall": 0.25,
+    "articles": [
+     "a0010",
+     "a0226"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0764",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0025",
+     "a0218",
+     "a0267"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0780",
+    "type": "inference_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0033",
+     "a0237"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0815",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0018",
+     "a0036"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0818",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0085",
+     "a0089",
+     "a0248"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0822",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0415",
+     "a0430",
+     "a0532"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0825",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0047",
+     "a0334"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0826",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0486",
+     "a0532"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0833",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0145",
+     "a0275",
+     "a0288"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0834",
+    "type": "inference_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0027",
+     "a0054",
+     "a0415"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0840",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0037",
+     "a0145",
+     "a0149"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0841",
+    "type": "temporal_query",
+    "recall": 0.0,
+    "articles": [
+     "a0166",
+     "a0204",
+     "a0315"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0845",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0047",
+     "a0048"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0866",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0074",
+     "a0298",
+     "a0357"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0871",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0470",
+     "a0471"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0885",
+    "type": "inference_query",
+    "recall": 0.0,
+    "articles": [
+     "a0226",
+     "a0305"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0891",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0427",
+     "a0605"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0904",
+    "type": "comparison_query",
+    "recall": 0.0,
+    "articles": [
+     "a0086",
+     "a0121",
+     "a0162"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0909",
+    "type": "temporal_query",
+    "recall": 0.0,
+    "articles": [
+     "a0028",
+     "a0074",
+     "a0485"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0965",
+    "type": "comparison_query",
+    "recall": 0.0,
+    "articles": [
+     "a0018",
+     "a0174"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0972",
+    "type": "inference_query",
+    "recall": 0.75,
+    "articles": [
+     "a0010",
+     "a0086",
+     "a0175"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0987",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0203"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0989",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0552",
+     "a0553"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0999",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0106",
+     "a0248",
+     "a0608"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1000",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0316",
+     "a0317",
+     "a0553"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1007",
+    "type": "temporal_query",
+    "recall": 0.0,
+    "articles": [
+     "a0015",
+     "a0237"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1014",
+    "type": "inference_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0355",
+     "a0456"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1015",
+    "type": "temporal_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0047",
+     "a0048"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1018",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0150",
+     "a0371",
+     "a0457"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1032",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0033",
+     "a0514",
+     "a0532"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1041",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0039",
+     "a0248",
+     "a0564"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1046",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0162",
+     "a0465",
+     "a0536"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1062",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0108",
+     "a0386",
+     "a0514"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1065",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0201",
+     "a0368",
+     "a0497"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1069",
+    "type": "temporal_query",
+    "recall": 0.5,
+    "articles": [
+     "a0554"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1072",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0042"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1077",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0233"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1082",
+    "type": "comparison_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0031",
+     "a0162"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1084",
+    "type": "inference_query",
+    "recall": 0.0,
+    "articles": [
+     "a0175",
+     "a0226"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1094",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0248",
+     "a0415"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1095",
+    "type": "inference_query",
+    "recall": 0.0,
+    "articles": [
+     "a0086",
+     "a0375"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1101",
+    "type": "inference_query",
+    "recall": 0.25,
+    "articles": [
+     "a0062",
+     "a0554"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1104",
+    "type": "temporal_query",
+    "recall": 0.5,
+    "articles": [
+     "a0091",
+     "a0452"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1114",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0415",
+     "a0536"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1116",
+    "type": "inference_query",
+    "recall": 0.0,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0175"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1125",
+    "type": "comparison_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0014",
+     "a0042",
+     "a0237"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1143",
+    "type": "comparison_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0033",
+     "a0126",
+     "a0334"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1160",
+    "type": "temporal_query",
+    "recall": 0.0,
+    "articles": [
+     "a0028",
+     "a0074",
+     "a0485"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1162",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0412",
+     "a0463",
+     "a0602"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1170",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0031",
+     "a0086"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1177",
+    "type": "comparison_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0106",
+     "a0141"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1183",
+    "type": "inference_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0237"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1203",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0009",
+     "a0031",
+     "a0305"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1205",
+    "type": "comparison_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0033",
+     "a0237"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1213",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0018",
+     "a0036"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1217",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0098",
+     "a0271",
+     "a0272"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1229",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0283",
+     "a0492",
+     "a0493"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1232",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0320",
+     "a0404",
+     "a0558"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1239",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0106",
+     "a0140"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1242",
+    "type": "temporal_query",
+    "recall": 0.5,
+    "articles": [
+     "a0364",
+     "a0431"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1244",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0108",
+     "a0532",
+     "a0554"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1245",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0033",
+     "a0298"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1259",
+    "type": "comparison_query",
+    "recall": 0.0,
+    "articles": [
+     "a0369",
+     "a0404",
+     "a0574"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1260",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0204",
+     "a0219",
+     "a0260"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1263",
+    "type": "inference_query",
+    "recall": 1.0,
+    "articles": [
+     "a0133",
+     "a0167",
+     "a0246"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1281",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0218",
+     "a0233",
+     "a0536"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1284",
+    "type": "comparison_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0194"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1285",
+    "type": "inference_query",
+    "recall": 0.25,
+    "articles": [
+     "a0010",
+     "a0086",
+     "a0175"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1288",
+    "type": "temporal_query",
+    "recall": 0.5,
+    "articles": [
+     "a0091",
+     "a0351"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1310",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0012",
+     "a0219",
+     "a0315"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1316",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0132",
+     "a0191",
+     "a0457"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1329",
+    "type": "inference_query",
+    "recall": 0.0,
+    "articles": [
+     "a0115",
+     "a0239"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1343",
+    "type": "inference_query",
+    "recall": 1.0,
+    "articles": [
+     "a0033",
+     "a0042",
+     "a0170"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1345",
+    "type": "temporal_query",
+    "recall": 0.5,
+    "articles": [
+     "a0018",
+     "a0036"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1365",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0061",
+     "a0206",
+     "a0207"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1366",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0033",
+     "a0532"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1392",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0037",
+     "a0146",
+     "a0439"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1415",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0136",
+     "a0530",
+     "a0565"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1422",
+    "type": "temporal_query",
+    "recall": 0.0,
+    "articles": [
+     "a0226"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1438",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0410"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1441",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0033",
+     "a0042"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1463",
+    "type": "temporal_query",
+    "recall": 0.5,
+    "articles": [
+     "a0202",
+     "a0432"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1488",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0033",
+     "a0398"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1520",
+    "type": "temporal_query",
+    "recall": 0.5,
+    "articles": [
+     "a0015",
+     "a0237"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1522",
+    "type": "inference_query",
+    "recall": 0.75,
+    "articles": [
+     "a0009",
+     "a0031",
+     "a0086"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1531",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0281",
+     "a0328",
+     "a0375"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1532",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0191",
+     "a0307"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1548",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0213",
+     "a0349",
+     "a0457"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1553",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0049",
+     "a0050"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1570",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0099",
+     "a0191"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1577",
+    "type": "inference_query",
+    "recall": 0.0,
+    "articles": [],
+    "refused": false
+   },
+   {
+    "qid": "q1578",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0011",
+     "a0161",
+     "a0226"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1601",
+    "type": "inference_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0010",
+     "a0011",
+     "a0175"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1614",
+    "type": "inference_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0033",
+     "a0355"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1618",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0001",
+     "a0125",
+     "a0218"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1635",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0099",
+     "a0456",
+     "a0536"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1642",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0009",
+     "a0031"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1647",
+    "type": "inference_query",
+    "recall": 0.0,
+    "articles": [
+     "a0009",
+     "a0226",
+     "a0497"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1648",
+    "type": "comparison_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0027",
+     "a0332"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1658",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0013",
+     "a0187",
+     "a0204"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1664",
+    "type": "temporal_query",
+    "recall": 0.0,
+    "articles": [
+     "a0009",
+     "a0226"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1684",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0033",
+     "a0472",
+     "a0532"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1688",
+    "type": "inference_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0010",
+     "a0030",
+     "a0086"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1707",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0215",
+     "a0321",
+     "a0337"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1717",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0124",
+     "a0195",
+     "a0196"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1722",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0171",
+     "a0172"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1728",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0010",
+     "a0121",
+     "a0226"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1732",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0468",
+     "a0518"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1738",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0100",
+     "a0422",
+     "a0554"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1742",
+    "type": "inference_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0015",
+     "a0115",
+     "a0237"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1744",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0318",
+     "a0319"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1752",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0075",
+     "a0338",
+     "a0492"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1763",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0010",
+     "a0175",
+     "a0226"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1771",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0024",
+     "a0099",
+     "a0262"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1779",
+    "type": "temporal_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0033"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1780",
+    "type": "temporal_query",
+    "recall": 0.5,
+    "articles": [
+     "a0202"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1809",
+    "type": "temporal_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0237"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1815",
+    "type": "temporal_query",
+    "recall": 0.5,
+    "articles": [
+     "a0213",
+     "a0452"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1819",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0042",
+     "a0170",
+     "a0355"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1821",
+    "type": "inference_query",
+    "recall": 0.0,
+    "articles": [
+     "a0048",
+     "a0099",
+     "a0516"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1833",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0380",
+     "a0381"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1878",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0120",
+     "a0429",
+     "a0536"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1919",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0161",
+     "a0415",
+     "a0448"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1933",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0048",
+     "a0091",
+     "a0415"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1941",
+    "type": "inference_query",
+    "recall": 0.25,
+    "articles": [
+     "a0042",
+     "a0355"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1954",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0191",
+     "a0253",
+     "a0532"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1961",
+    "type": "inference_query",
+    "recall": 0.25,
+    "articles": [
+     "a0010",
+     "a0031",
+     "a0226"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1979",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0061",
+     "a0554"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1981",
+    "type": "temporal_query",
+    "recall": 0.0,
+    "articles": [
+     "a0010",
+     "a0226"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1982",
+    "type": "temporal_query",
+    "recall": 0.5,
+    "articles": [
+     "a0033",
+     "a0355"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1992",
+    "type": "comparison_query",
+    "recall": 0.0,
+    "articles": [
+     "a0088",
+     "a0290"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2004",
+    "type": "comparison_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0015",
+     "a0237"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2009",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0077",
+     "a0213"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2014",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0009",
+     "a0031",
+     "a0086"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2020",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0191"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2023",
+    "type": "inference_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0010",
+     "a0031",
+     "a0086"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2026",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0115",
+     "a0139",
+     "a0532"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2037",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0238",
+     "a0472"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2046",
+    "type": "comparison_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0031",
+     "a0083",
+     "a0086"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2060",
+    "type": "temporal_query",
+    "recall": 0.5,
+    "articles": [
+     "a0264",
+     "a0368"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2068",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0466",
+     "a0467"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2075",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0003",
+     "a0362"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2081",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0033",
+     "a0042",
+     "a0237"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2085",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0154",
+     "a0397",
+     "a0502"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2097",
+    "type": "temporal_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0033",
+     "a0042"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2099",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0338",
+     "a0415",
+     "a0581"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2110",
+    "type": "temporal_query",
+    "recall": 0.0,
+    "articles": [
+     "a0010",
+     "a0226"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2118",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0121",
+     "a0226"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2124",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0273",
+     "a0274"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2129",
+    "type": "temporal_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0015",
+     "a0237"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2132",
+    "type": "inference_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0010",
+     "a0031",
+     "a0305"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2144",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0054",
+     "a0416"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2153",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0492"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2159",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0410",
+     "a0485"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2162",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0354",
+     "a0520"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2164",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0238",
+     "a0248",
+     "a0557"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2214",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0026",
+     "a0268",
+     "a0488"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2242",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0076",
+     "a0385"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2245",
+    "type": "comparison_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0026",
+     "a0222",
+     "a0507"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2250",
+    "type": "inference_query",
+    "recall": 0.0,
+    "articles": [
+     "a0053",
+     "a0226",
+     "a0529"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2263",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0033",
+     "a0216",
+     "a0532"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2279",
+    "type": "temporal_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0033",
+     "a0075"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2293",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0009",
+     "a0010"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2298",
+    "type": "comparison_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0042",
+     "a0170",
+     "a0355"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2300",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0076",
+     "a0150",
+     "a0344"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2302",
+    "type": "inference_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0048",
+     "a0054",
+     "a0332"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2304",
+    "type": "inference_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0010",
+     "a0086",
+     "a0175"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2310",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0191",
+     "a0212",
+     "a0367"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2314",
+    "type": "inference_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0010",
+     "a0175",
+     "a0582"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2319",
+    "type": "temporal_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0015",
+     "a0237"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2321",
+    "type": "comparison_query",
+    "recall": 0.0,
+    "articles": [
+     "a0042",
+     "a0355"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2351",
+    "type": "temporal_query",
+    "recall": 0.0,
+    "articles": [
+     "a0015",
+     "a0237"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2352",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0048",
+     "a0365"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2361",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0049",
+     "a0398",
+     "a0415"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2397",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0031",
+     "a0086",
+     "a0305"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2400",
+    "type": "inference_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0033",
+     "a0237"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2406",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0091",
+     "a0287",
+     "a0520"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2415",
+    "type": "temporal_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0169",
+     "a0354"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2419",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0185",
+     "a0311"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2431",
+    "type": "temporal_query",
+    "recall": 0.5,
+    "articles": [
+     "a0180",
+     "a0341"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2432",
+    "type": "temporal_query",
+    "recall": 0.5,
+    "articles": [
+     "a0094",
+     "a0165",
+     "a0562"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2437",
+    "type": "inference_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0027",
+     "a0332"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2439",
+    "type": "inference_query",
+    "recall": 0.75,
+    "articles": [
+     "a0010",
+     "a0011"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2441",
+    "type": "temporal_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0033"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2453",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0349",
+     "a0415",
+     "a0585"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2461",
+    "type": "temporal_query",
+    "recall": 0.0,
+    "articles": [
+     "a0167",
+     "a0300",
+     "a0493"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2465",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0191",
+     "a0248",
+     "a0410"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2467",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0337",
+     "a0338",
+     "a0581"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2496",
+    "type": "inference_query",
+    "recall": 1.0,
+    "articles": [
+     "a0208",
+     "a0209"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2513",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0120",
+     "a0422",
+     "a0429"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2519",
+    "type": "temporal_query",
+    "recall": 0.0,
+    "articles": [
+     "a0049",
+     "a0106"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2537",
+    "type": "temporal_query",
+    "recall": 0.0,
+    "articles": [
+     "a0028",
+     "a0217",
+     "a0479"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2548",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0072"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2555",
+    "type": "temporal_query",
+    "recall": 0.0,
+    "articles": [
+     "a0111",
+     "a0217",
+     "a0267"
+    ],
+    "refused": false
+   }
+  ]
+ },
+ "agent": {
+  "system": "agent",
+  "n": 300,
+  "recall_mean": 0.8019,
+  "all_gold_found": 0.5733,
+  "by_type": {
+   "comparison_query": {
+    "recall": 0.8356,
+    "all_gold_found": 0.6933,
+    "n": 75
+   },
+   "inference_query": {
+    "recall": 0.6833,
+    "all_gold_found": 0.3333,
+    "n": 75
+   },
+   "temporal_query": {
+    "recall": 0.8867,
+    "all_gold_found": 0.6933,
+    "n": 75
+   }
+  },
+  "refusal_rate": {
+   "comparison_query": 0.0133,
+   "inference_query": 0,
+   "null_query": 0.6533,
+   "temporal_query": 0
+  },
+  "graph_ms_mean": 6.9,
+  "select_ms_p50": 9.3,
+  "rows": [
+   {
+    "qid": "q0008",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0011",
+     "a0047",
+     "a0048",
+     "a0099",
+     "a0116"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0009",
+    "type": "inference_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0237",
+     "a0256",
+     "a0299"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0023",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0018",
+     "a0036",
+     "a0051",
+     "a0159",
+     "a0358",
+     "a0360"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0026",
+    "type": "temporal_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0032",
+     "a0033",
+     "a0042",
+     "a0170",
+     "a0237",
+     "a0514"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0048",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0085",
+     "a0182",
+     "a0217",
+     "a0410",
+     "a0456",
+     "a0485",
+     "a0536"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0059",
+    "type": "comparison_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0014",
+     "a0091",
+     "a0170",
+     "a0237",
+     "a0355"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0069",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0090",
+     "a0091",
+     "a0104",
+     "a0222",
+     "a0424",
+     "a0521"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0074",
+    "type": "inference_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0013",
+     "a0101",
+     "a0142",
+     "a0152",
+     "a0543"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0078",
+    "type": "inference_query",
+    "recall": 0.75,
+    "articles": [
+     "a0009",
+     "a0031",
+     "a0083",
+     "a0086",
+     "a0121",
+     "a0175",
+     "a0293"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0081",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0071",
+     "a0072",
+     "a0183",
+     "a0202",
+     "a0264",
+     "a0432"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0084",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0037",
+     "a0119",
+     "a0144",
+     "a0200",
+     "a0290",
+     "a0480"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0107",
+    "type": "inference_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0014",
+     "a0015",
+     "a0033",
+     "a0042",
+     "a0237",
+     "a0256"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0114",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0043",
+     "a0075",
+     "a0181",
+     "a0182",
+     "a0410",
+     "a0532"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q0121",
+    "type": "inference_query",
+    "recall": 0.0,
+    "articles": [
+     "a0116",
+     "a0334",
+     "a0383",
+     "a0514",
+     "a0527",
+     "a0536"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0125",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0108",
+     "a0284",
+     "a0336",
+     "a0345",
+     "a0371",
+     "a0605"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0134",
+    "type": "inference_query",
+    "recall": 1.0,
+    "articles": [
+     "a0054",
+     "a0117",
+     "a0248",
+     "a0332",
+     "a0333",
+     "a0415",
+     "a0516"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0136",
+    "type": "inference_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0058",
+     "a0149",
+     "a0275",
+     "a0276",
+     "a0317",
+     "a0331",
+     "a0500"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0150",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0008",
+     "a0108",
+     "a0316",
+     "a0322",
+     "a0504",
+     "a0531"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q0160",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0049",
+     "a0181",
+     "a0182",
+     "a0217",
+     "a0398",
+     "a0430",
+     "a0456"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q0169",
+    "type": "temporal_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0116",
+     "a0126",
+     "a0237",
+     "a0334"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0175",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0108",
+     "a0154",
+     "a0155",
+     "a0322",
+     "a0504",
+     "a0582"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0176",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0079",
+     "a0170",
+     "a0180",
+     "a0299",
+     "a0353",
+     "a0355"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0181",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0014",
+     "a0015",
+     "a0248",
+     "a0372",
+     "a0607"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0205",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0008",
+     "a0108",
+     "a0316",
+     "a0322",
+     "a0504",
+     "a0531"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q0208",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0010",
+     "a0043",
+     "a0073",
+     "a0074",
+     "a0075",
+     "a0099",
+     "a0237",
+     "a0338",
+     "a0581"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0213",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0013",
+     "a0089",
+     "a0093",
+     "a0152",
+     "a0206",
+     "a0336"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0225",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0089",
+     "a0108",
+     "a0206",
+     "a0336",
+     "a0427",
+     "a0542"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0227",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0134",
+     "a0135",
+     "a0138",
+     "a0218",
+     "a0412"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0240",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0200",
+     "a0202",
+     "a0282",
+     "a0311",
+     "a0314",
+     "a0439"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0243",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0067",
+     "a0158",
+     "a0270",
+     "a0467",
+     "a0518",
+     "a0569"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0244",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0145",
+     "a0146",
+     "a0197",
+     "a0198",
+     "a0317",
+     "a0553"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0245",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0064",
+     "a0231",
+     "a0249",
+     "a0288",
+     "a0290",
+     "a0394",
+     "a0444"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0262",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0011",
+     "a0048",
+     "a0160",
+     "a0248",
+     "a0272",
+     "a0332",
+     "a0334"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0263",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0111",
+     "a0239",
+     "a0252",
+     "a0253",
+     "a0418",
+     "a0601"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0267",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0050",
+     "a0054",
+     "a0170",
+     "a0191",
+     "a0214",
+     "a0338",
+     "a0539"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q0270",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0008",
+     "a0102",
+     "a0108",
+     "a0316",
+     "a0322",
+     "a0531"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0274",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0031",
+     "a0086",
+     "a0121",
+     "a0175"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0287",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0028",
+     "a0087",
+     "a0298",
+     "a0357",
+     "a0485",
+     "a0582"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0294",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0021",
+     "a0044",
+     "a0046",
+     "a0174",
+     "a0295",
+     "a0559"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0298",
+    "type": "comparison_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0009",
+     "a0053",
+     "a0083",
+     "a0086",
+     "a0175",
+     "a0293"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0302",
+    "type": "comparison_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0053",
+     "a0083",
+     "a0086",
+     "a0293"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0305",
+    "type": "inference_query",
+    "recall": 0.75,
+    "articles": [
+     "a0002",
+     "a0235",
+     "a0308",
+     "a0520",
+     "a0521",
+     "a0527"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0307",
+    "type": "temporal_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0074",
+     "a0189",
+     "a0208",
+     "a0209",
+     "a0283",
+     "a0451",
+     "a0523"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0308",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0013",
+     "a0063",
+     "a0187",
+     "a0204",
+     "a0370",
+     "a0395"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0332",
+    "type": "inference_query",
+    "recall": 0.75,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0011",
+     "a0030",
+     "a0031",
+     "a0334"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0334",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0075",
+     "a0116",
+     "a0215",
+     "a0334",
+     "a0372",
+     "a0430"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0350",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0044",
+     "a0154",
+     "a0193",
+     "a0257",
+     "a0381",
+     "a0461",
+     "a0543"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q0374",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0108",
+     "a0461",
+     "a0491",
+     "a0504",
+     "a0607"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0380",
+    "type": "temporal_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0032",
+     "a0033",
+     "a0042",
+     "a0170",
+     "a0237",
+     "a0514"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0388",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0135",
+     "a0257",
+     "a0336",
+     "a0442",
+     "a0486",
+     "a0543"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q0403",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0005",
+     "a0006",
+     "a0180",
+     "a0224",
+     "a0353",
+     "a0474",
+     "a0553"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0416",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0115",
+     "a0136",
+     "a0141",
+     "a0269",
+     "a0293",
+     "a0477"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0422",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0010",
+     "a0053",
+     "a0083",
+     "a0086",
+     "a0175",
+     "a0293"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0425",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0044",
+     "a0189",
+     "a0208",
+     "a0209",
+     "a0344",
+     "a0523"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0433",
+    "type": "comparison_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0010",
+     "a0031",
+     "a0053",
+     "a0083",
+     "a0086",
+     "a0293"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0439",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0011",
+     "a0030",
+     "a0031"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0441",
+    "type": "inference_query",
+    "recall": 1.0,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0048",
+     "a0126",
+     "a0237",
+     "a0334"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0451",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0041",
+     "a0088",
+     "a0105",
+     "a0534",
+     "a0535"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0456",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0038",
+     "a0048",
+     "a0161",
+     "a0268",
+     "a0312",
+     "a0313",
+     "a0365"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0460",
+    "type": "inference_query",
+    "recall": 1.0,
+    "articles": [
+     "a0021",
+     "a0045",
+     "a0046",
+     "a0174",
+     "a0295"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0461",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0001",
+     "a0028",
+     "a0087",
+     "a0298",
+     "a0357",
+     "a0485",
+     "a0582"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0469",
+    "type": "inference_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0033",
+     "a0048",
+     "a0115",
+     "a0116",
+     "a0237",
+     "a0334"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0479",
+    "type": "inference_query",
+    "recall": 1.0,
+    "articles": [
+     "a0048",
+     "a0054",
+     "a0116",
+     "a0333",
+     "a0415",
+     "a0516"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0481",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0060",
+     "a0061",
+     "a0201",
+     "a0207",
+     "a0264",
+     "a0497"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0491",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0199",
+     "a0216",
+     "a0286",
+     "a0318",
+     "a0319",
+     "a0420",
+     "a0514",
+     "a0537"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q0492",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0010",
+     "a0031",
+     "a0083",
+     "a0086",
+     "a0175",
+     "a0529"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0494",
+    "type": "inference_query",
+    "recall": 1.0,
+    "articles": [
+     "a0116",
+     "a0199",
+     "a0514",
+     "a0537",
+     "a0547",
+     "a0548"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0497",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0111",
+     "a0112",
+     "a0321",
+     "a0479",
+     "a0503"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0502",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0215",
+     "a0226",
+     "a0375",
+     "a0385",
+     "a0536"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0506",
+    "type": "inference_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0042",
+     "a0075",
+     "a0116",
+     "a0170",
+     "a0287",
+     "a0301",
+     "a0465"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0508",
+    "type": "temporal_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0011",
+     "a0031",
+     "a0230",
+     "a0256",
+     "a0262"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0510",
+    "type": "inference_query",
+    "recall": 0.0,
+    "articles": [
+     "a0027",
+     "a0032",
+     "a0074",
+     "a0189",
+     "a0283",
+     "a0523",
+     "a0530"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0511",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0068",
+     "a0084",
+     "a0130",
+     "a0153",
+     "a0392",
+     "a0488",
+     "a0582"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q0521",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0011",
+     "a0047",
+     "a0048",
+     "a0099",
+     "a0365",
+     "a0465"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0544",
+    "type": "inference_query",
+    "recall": 0.25,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0237",
+     "a0256",
+     "a0299",
+     "a0334"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0559",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0009",
+     "a0011",
+     "a0031",
+     "a0112",
+     "a0262"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0582",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0079",
+     "a0180",
+     "a0224",
+     "a0353",
+     "a0504"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0585",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0235",
+     "a0520",
+     "a0521",
+     "a0527",
+     "a0536",
+     "a0574"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0600",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0239",
+     "a0336",
+     "a0345",
+     "a0427",
+     "a0605"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0601",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0187",
+     "a0204",
+     "a0315",
+     "a0422",
+     "a0438",
+     "a0561"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0608",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0213",
+     "a0260",
+     "a0307",
+     "a0308",
+     "a0354",
+     "a0382",
+     "a0435"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0610",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0169",
+     "a0308",
+     "a0354",
+     "a0452",
+     "a0524",
+     "a0550"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0617",
+    "type": "inference_query",
+    "recall": 1.0,
+    "articles": [
+     "a0021",
+     "a0044",
+     "a0045",
+     "a0046",
+     "a0059",
+     "a0295"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0625",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0233",
+     "a0234",
+     "a0257",
+     "a0262",
+     "a0458",
+     "a0543"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0628",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0035",
+     "a0037",
+     "a0058",
+     "a0144",
+     "a0145",
+     "a0149"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0633",
+    "type": "temporal_query",
+    "recall": 0.5,
+    "articles": [
+     "a0211",
+     "a0361",
+     "a0363",
+     "a0381",
+     "a0455",
+     "a0464"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0634",
+    "type": "temporal_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0010",
+     "a0031",
+     "a0256",
+     "a0262",
+     "a0511"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0638",
+    "type": "comparison_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0011",
+     "a0032",
+     "a0033",
+     "a0116",
+     "a0141",
+     "a0248",
+     "a0256",
+     "a0278"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0647",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0048",
+     "a0116",
+     "a0163",
+     "a0191",
+     "a0199",
+     "a0332",
+     "a0496",
+     "a0516"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q0651",
+    "type": "inference_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0024",
+     "a0032",
+     "a0033",
+     "a0141",
+     "a0153",
+     "a0256",
+     "a0304"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0652",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0169",
+     "a0308",
+     "a0354",
+     "a0452",
+     "a0524",
+     "a0550"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0653",
+    "type": "inference_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0042",
+     "a0049",
+     "a0116",
+     "a0237",
+     "a0549"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0659",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0089",
+     "a0092",
+     "a0152",
+     "a0330",
+     "a0438",
+     "a0543"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0680",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0048",
+     "a0075",
+     "a0116",
+     "a0338",
+     "a0415",
+     "a0485",
+     "a0581"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q0683",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0089",
+     "a0284",
+     "a0330",
+     "a0336",
+     "a0371",
+     "a0427",
+     "a0476",
+     "a0542"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0685",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0108",
+     "a0313",
+     "a0316",
+     "a0322",
+     "a0457",
+     "a0504"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q0687",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0014",
+     "a0170",
+     "a0235",
+     "a0355",
+     "a0539",
+     "a0575",
+     "a0607"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q0689",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0024",
+     "a0248",
+     "a0257",
+     "a0413",
+     "a0457",
+     "a0543",
+     "a0564"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q0699",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0079",
+     "a0180",
+     "a0224",
+     "a0258",
+     "a0353",
+     "a0411"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0702",
+    "type": "inference_query",
+    "recall": 0.0,
+    "articles": [
+     "a0035",
+     "a0059",
+     "a0149",
+     "a0183",
+     "a0200",
+     "a0275",
+     "a0343",
+     "a0447"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0707",
+    "type": "inference_query",
+    "recall": 1.0,
+    "articles": [
+     "a0062",
+     "a0359",
+     "a0368",
+     "a0497",
+     "a0522",
+     "a0589"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0709",
+    "type": "temporal_query",
+    "recall": 0.5,
+    "articles": [
+     "a0024",
+     "a0025",
+     "a0153",
+     "a0248",
+     "a0396"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0722",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0060",
+     "a0072",
+     "a0183",
+     "a0202",
+     "a0207",
+     "a0264",
+     "a0433"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0727",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0099",
+     "a0312",
+     "a0313",
+     "a0505",
+     "a0506"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0736",
+    "type": "temporal_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0030",
+     "a0031",
+     "a0053",
+     "a0083",
+     "a0162",
+     "a0293"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0744",
+    "type": "temporal_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0010",
+     "a0031",
+     "a0256",
+     "a0262",
+     "a0511"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0761",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0011",
+     "a0030",
+     "a0116",
+     "a0334",
+     "a0374"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0764",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0257",
+     "a0267",
+     "a0335",
+     "a0486",
+     "a0543"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q0780",
+    "type": "inference_query",
+    "recall": 1.0,
+    "articles": [
+     "a0015",
+     "a0032",
+     "a0033",
+     "a0237",
+     "a0301",
+     "a0334"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0815",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0018",
+     "a0036",
+     "a0046",
+     "a0051",
+     "a0159",
+     "a0360"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0818",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0089",
+     "a0108",
+     "a0109",
+     "a0284",
+     "a0322",
+     "a0330",
+     "a0336"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0822",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0075",
+     "a0116",
+     "a0230",
+     "a0239",
+     "a0334",
+     "a0373",
+     "a0514",
+     "a0536",
+     "a0537"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q0825",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0047",
+     "a0048",
+     "a0116",
+     "a0126",
+     "a0334",
+     "a0365"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0826",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0076",
+     "a0135",
+     "a0218",
+     "a0257",
+     "a0486",
+     "a0543"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q0833",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0144",
+     "a0149",
+     "a0275",
+     "a0288",
+     "a0290",
+     "a0394"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0834",
+    "type": "inference_query",
+    "recall": 1.0,
+    "articles": [
+     "a0027",
+     "a0054",
+     "a0248",
+     "a0278",
+     "a0332",
+     "a0333"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0840",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0035",
+     "a0037",
+     "a0058",
+     "a0144",
+     "a0149",
+     "a0494"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0841",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0013",
+     "a0063",
+     "a0187",
+     "a0315",
+     "a0370"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0845",
+    "type": "inference_query",
+    "recall": 1.0,
+    "articles": [
+     "a0047",
+     "a0048",
+     "a0050",
+     "a0099",
+     "a0365"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0866",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0029",
+     "a0073",
+     "a0125",
+     "a0217",
+     "a0413",
+     "a0486"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0871",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0031",
+     "a0097",
+     "a0470",
+     "a0471",
+     "a0529",
+     "a0557"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0885",
+    "type": "inference_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0083",
+     "a0086",
+     "a0175",
+     "a0293",
+     "a0305"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0891",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0052",
+     "a0184",
+     "a0330",
+     "a0345",
+     "a0427",
+     "a0605"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0904",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0053",
+     "a0083",
+     "a0086",
+     "a0175",
+     "a0226",
+     "a0293",
+     "a0305"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0909",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0028",
+     "a0087",
+     "a0112",
+     "a0357",
+     "a0485",
+     "a0503",
+     "a0582"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0965",
+    "type": "comparison_query",
+    "recall": 0.0,
+    "articles": [
+     "a0044",
+     "a0045",
+     "a0046",
+     "a0174",
+     "a0295",
+     "a0559"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0972",
+    "type": "inference_query",
+    "recall": 0.75,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0030",
+     "a0053",
+     "a0083",
+     "a0086",
+     "a0175"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0987",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0041",
+     "a0088",
+     "a0203",
+     "a0260",
+     "a0535"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0989",
+    "type": "temporal_query",
+    "recall": 0.5,
+    "articles": [
+     "a0056",
+     "a0183",
+     "a0197",
+     "a0317",
+     "a0331",
+     "a0386",
+     "a0553"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0999",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0075",
+     "a0116",
+     "a0237",
+     "a0256",
+     "a0267",
+     "a0401",
+     "a0405"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1000",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0114",
+     "a0311",
+     "a0316",
+     "a0317",
+     "a0386",
+     "a0494",
+     "a0553"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1007",
+    "type": "temporal_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0014",
+     "a0033",
+     "a0237",
+     "a0248",
+     "a0372"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1014",
+    "type": "inference_query",
+    "recall": 1.0,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0042",
+     "a0237",
+     "a0355"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1015",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0011",
+     "a0047",
+     "a0048",
+     "a0049",
+     "a0116",
+     "a0365"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1018",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0108",
+     "a0284",
+     "a0322",
+     "a0336",
+     "a0345"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1032",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0011",
+     "a0033",
+     "a0038",
+     "a0334",
+     "a0367",
+     "a0514",
+     "a0537",
+     "a0580"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q1041",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0039",
+     "a0048",
+     "a0098",
+     "a0153",
+     "a0457",
+     "a0528",
+     "a0564"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1046",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0033",
+     "a0043",
+     "a0049",
+     "a0116",
+     "a0199",
+     "a0334"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q1062",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0094",
+     "a0165",
+     "a0266",
+     "a0487",
+     "a0514",
+     "a0547",
+     "a0559"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q1065",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0201",
+     "a0207",
+     "a0296",
+     "a0368",
+     "a0497",
+     "a0589"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1069",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0060",
+     "a0061",
+     "a0264",
+     "a0359",
+     "a0554"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1072",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0042",
+     "a0160",
+     "a0237"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1077",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0233",
+     "a0247",
+     "a0261",
+     "a0285",
+     "a0436"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1082",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0011",
+     "a0030",
+     "a0031"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1084",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0083",
+     "a0086",
+     "a0121",
+     "a0175",
+     "a0293"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1094",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0108",
+     "a0316",
+     "a0322",
+     "a0504",
+     "a0531"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1095",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0010",
+     "a0053",
+     "a0083",
+     "a0086",
+     "a0162",
+     "a0175"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1101",
+    "type": "inference_query",
+    "recall": 0.75,
+    "articles": [
+     "a0060",
+     "a0061",
+     "a0062",
+     "a0359",
+     "a0368"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1104",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0165",
+     "a0213",
+     "a0327",
+     "a0452",
+     "a0453",
+     "a0550",
+     "a0591"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1114",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0215",
+     "a0226",
+     "a0375",
+     "a0385",
+     "a0536"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1116",
+    "type": "inference_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0031",
+     "a0083",
+     "a0086",
+     "a0305"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1125",
+    "type": "comparison_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0014",
+     "a0015",
+     "a0033",
+     "a0170",
+     "a0237",
+     "a0355"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1143",
+    "type": "comparison_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0033",
+     "a0116",
+     "a0126",
+     "a0170",
+     "a0237",
+     "a0334"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1160",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0028",
+     "a0087",
+     "a0298",
+     "a0357",
+     "a0485",
+     "a0582"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1162",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0108",
+     "a0234",
+     "a0316",
+     "a0322",
+     "a0504"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q1170",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0031",
+     "a0083",
+     "a0086",
+     "a0175",
+     "a0293"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1177",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0106",
+     "a0140",
+     "a0141",
+     "a0304",
+     "a0335",
+     "a0608"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1183",
+    "type": "inference_query",
+    "recall": 1.0,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0116",
+     "a0161",
+     "a0237",
+     "a0334",
+     "a0580"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1203",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0030",
+     "a0031",
+     "a0116",
+     "a0237",
+     "a0256"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1205",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0014",
+     "a0015",
+     "a0033",
+     "a0039",
+     "a0237",
+     "a0355"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1213",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0018",
+     "a0036",
+     "a0046",
+     "a0051",
+     "a0159",
+     "a0360"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1217",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0047",
+     "a0098",
+     "a0271",
+     "a0278",
+     "a0380"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1229",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0001",
+     "a0028",
+     "a0298",
+     "a0357",
+     "a0485"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q1232",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0320",
+     "a0479",
+     "a0520",
+     "a0527",
+     "a0600"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1239",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0025",
+     "a0047",
+     "a0106",
+     "a0140",
+     "a0335",
+     "a0608"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1242",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0211",
+     "a0350",
+     "a0363",
+     "a0364",
+     "a0455"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1244",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0010",
+     "a0061",
+     "a0079",
+     "a0132",
+     "a0133",
+     "a0322",
+     "a0344",
+     "a0531"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q1245",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0015",
+     "a0025",
+     "a0153",
+     "a0257",
+     "a0318",
+     "a0485",
+     "a0543"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q1259",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0211",
+     "a0271",
+     "a0320",
+     "a0381",
+     "a0520",
+     "a0527",
+     "a0600"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1260",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0129",
+     "a0187",
+     "a0204",
+     "a0260",
+     "a0315",
+     "a0444"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1263",
+    "type": "inference_query",
+    "recall": 1.0,
+    "articles": [
+     "a0133",
+     "a0246",
+     "a0409",
+     "a0482",
+     "a0532"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1281",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0001",
+     "a0253",
+     "a0321",
+     "a0332",
+     "a0410",
+     "a0485",
+     "a0602"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q1284",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0061",
+     "a0194",
+     "a0245",
+     "a0273",
+     "a0341",
+     "a0344"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1285",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0031",
+     "a0121",
+     "a0175"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1288",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0235",
+     "a0351",
+     "a0520",
+     "a0584",
+     "a0600"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1310",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0012",
+     "a0166",
+     "a0219",
+     "a0366",
+     "a0425",
+     "a0546"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1316",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0063",
+     "a0064",
+     "a0133",
+     "a0246",
+     "a0307",
+     "a0371"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q1329",
+    "type": "inference_query",
+    "recall": 1.0,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0039",
+     "a0042",
+     "a0075",
+     "a0237"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1343",
+    "type": "inference_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0042",
+     "a0237",
+     "a0299",
+     "a0355"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1345",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0018",
+     "a0019",
+     "a0036",
+     "a0159",
+     "a0254",
+     "a0360"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1365",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0061",
+     "a0089",
+     "a0184",
+     "a0206",
+     "a0207",
+     "a0330",
+     "a0370"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1366",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0025",
+     "a0234",
+     "a0257",
+     "a0410",
+     "a0543",
+     "a0599"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q1392",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0006",
+     "a0056",
+     "a0145",
+     "a0149",
+     "a0198",
+     "a0311",
+     "a0331"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1415",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0102",
+     "a0108",
+     "a0155",
+     "a0316",
+     "a0322",
+     "a0504"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1422",
+    "type": "temporal_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0053",
+     "a0083",
+     "a0121",
+     "a0162",
+     "a0175",
+     "a0293",
+     "a0319"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1438",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0182",
+     "a0306",
+     "a0410",
+     "a0503",
+     "a0532",
+     "a0599"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q1441",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0042",
+     "a0237",
+     "a0256"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1463",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0072",
+     "a0114",
+     "a0202",
+     "a0432",
+     "a0433"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1488",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0008",
+     "a0102",
+     "a0108",
+     "a0316",
+     "a0322",
+     "a0531"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q1520",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0014",
+     "a0015",
+     "a0248",
+     "a0372",
+     "a0607"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1522",
+    "type": "inference_query",
+    "recall": 1.0,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0011",
+     "a0030",
+     "a0031",
+     "a0488"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1531",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0085",
+     "a0127",
+     "a0171",
+     "a0182",
+     "a0410",
+     "a0485",
+     "a0513"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1532",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0063",
+     "a0132",
+     "a0133",
+     "a0246",
+     "a0307",
+     "a0482"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q1548",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0184",
+     "a0206",
+     "a0257",
+     "a0371",
+     "a0543"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1553",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0049",
+     "a0050",
+     "a0116",
+     "a0334",
+     "a0539"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1570",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0115",
+     "a0127",
+     "a0170",
+     "a0364",
+     "a0461",
+     "a0498",
+     "a0539"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1577",
+    "type": "inference_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0116",
+     "a0170",
+     "a0256",
+     "a0299"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1578",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0038",
+     "a0181",
+     "a0334",
+     "a0415",
+     "a0448",
+     "a0458",
+     "a0580"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q1601",
+    "type": "inference_query",
+    "recall": 1.0,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0011",
+     "a0030",
+     "a0031",
+     "a0529"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1614",
+    "type": "inference_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0033",
+     "a0042",
+     "a0074",
+     "a0334",
+     "a0401",
+     "a0405",
+     "a0468"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1618",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0206",
+     "a0284",
+     "a0336",
+     "a0345",
+     "a0542",
+     "a0605"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1635",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0002",
+     "a0215",
+     "a0226",
+     "a0375",
+     "a0536"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1642",
+    "type": "inference_query",
+    "recall": 0.75,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0031",
+     "a0086",
+     "a0121",
+     "a0175"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1647",
+    "type": "inference_query",
+    "recall": 1.0,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0011",
+     "a0086",
+     "a0121",
+     "a0175"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1648",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0027",
+     "a0054",
+     "a0332",
+     "a0333",
+     "a0415",
+     "a0516"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1658",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0013",
+     "a0093",
+     "a0187",
+     "a0204",
+     "a0315",
+     "a0370"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1664",
+    "type": "temporal_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0010",
+     "a0121",
+     "a0127",
+     "a0401",
+     "a0551"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1684",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0102",
+     "a0108",
+     "a0316",
+     "a0322",
+     "a0400",
+     "a0531"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q1688",
+    "type": "inference_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0030",
+     "a0083",
+     "a0162",
+     "a0175",
+     "a0374"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1707",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0215",
+     "a0226",
+     "a0321",
+     "a0332",
+     "a0412",
+     "a0536"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1717",
+    "type": "comparison_query",
+    "recall": 0.0,
+    "articles": [
+     "a0011",
+     "a0026",
+     "a0043",
+     "a0256",
+     "a0396",
+     "a0593"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1722",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0147",
+     "a0171",
+     "a0172",
+     "a0244",
+     "a0493",
+     "a0561"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1728",
+    "type": "inference_query",
+    "recall": 0.25,
+    "articles": [
+     "a0010",
+     "a0083",
+     "a0162",
+     "a0175",
+     "a0226",
+     "a0334",
+     "a0536"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1732",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0030",
+     "a0158",
+     "a0304",
+     "a0468",
+     "a0511",
+     "a0518"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1738",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0132",
+     "a0151",
+     "a0184",
+     "a0246",
+     "a0257",
+     "a0543"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q1742",
+    "type": "inference_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0115",
+     "a0237",
+     "a0256",
+     "a0334",
+     "a0514"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1744",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0199",
+     "a0318",
+     "a0319",
+     "a0514",
+     "a0537"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1752",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0043",
+     "a0075",
+     "a0181",
+     "a0239",
+     "a0332",
+     "a0338",
+     "a0536",
+     "a0581"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q1763",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0086",
+     "a0162",
+     "a0175",
+     "a0226"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1771",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0008",
+     "a0108",
+     "a0316",
+     "a0322",
+     "a0504",
+     "a0531"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1779",
+    "type": "temporal_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0015",
+     "a0032",
+     "a0033",
+     "a0160",
+     "a0237",
+     "a0514"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1780",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0143",
+     "a0200",
+     "a0202",
+     "a0282",
+     "a0311",
+     "a0314"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1809",
+    "type": "temporal_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0042",
+     "a0098",
+     "a0237"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1815",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0165",
+     "a0213",
+     "a0327",
+     "a0452",
+     "a0453",
+     "a0550",
+     "a0591"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1819",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0042",
+     "a0043",
+     "a0116",
+     "a0237"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q1821",
+    "type": "inference_query",
+    "recall": 1.0,
+    "articles": [
+     "a0048",
+     "a0054",
+     "a0160",
+     "a0332",
+     "a0333",
+     "a0415",
+     "a0516"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1833",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0211",
+     "a0271",
+     "a0363",
+     "a0380",
+     "a0381",
+     "a0455"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1878",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0102",
+     "a0108",
+     "a0316",
+     "a0322",
+     "a0531"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q1919",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0043",
+     "a0075",
+     "a0239",
+     "a0257",
+     "a0458",
+     "a0532",
+     "a0543"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1933",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0116",
+     "a0287",
+     "a0351",
+     "a0365",
+     "a0526",
+     "a0576",
+     "a0600"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q1941",
+    "type": "inference_query",
+    "recall": 0.25,
+    "articles": [
+     "a0015",
+     "a0042",
+     "a0170",
+     "a0299",
+     "a0355"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1954",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0033",
+     "a0043",
+     "a0075",
+     "a0116",
+     "a0199",
+     "a0216",
+     "a0332",
+     "a0516"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q1961",
+    "type": "inference_query",
+    "recall": 0.75,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0031",
+     "a0083",
+     "a0175",
+     "a0293"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1979",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0060",
+     "a0061",
+     "a0264",
+     "a0359",
+     "a0554"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1981",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0011",
+     "a0030",
+     "a0272",
+     "a0514"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1982",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0033",
+     "a0237",
+     "a0299",
+     "a0337",
+     "a0355",
+     "a0488"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1992",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0040",
+     "a0202",
+     "a0275",
+     "a0290",
+     "a0386",
+     "a0394"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2004",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0042",
+     "a0048",
+     "a0116",
+     "a0237",
+     "a0256"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2009",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0077",
+     "a0078",
+     "a0099",
+     "a0125",
+     "a0217",
+     "a0413"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2014",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0011",
+     "a0030",
+     "a0031",
+     "a0033",
+     "a0116"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2020",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0186",
+     "a0191",
+     "a0297",
+     "a0344",
+     "a0481",
+     "a0490"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2023",
+    "type": "inference_query",
+    "recall": 1.0,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0011",
+     "a0031",
+     "a0237",
+     "a0529"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2026",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0052",
+     "a0108",
+     "a0284",
+     "a0322",
+     "a0345",
+     "a0427",
+     "a0605"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2037",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0230",
+     "a0238",
+     "a0239",
+     "a0436",
+     "a0472",
+     "a0566"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2046",
+    "type": "comparison_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0010",
+     "a0053",
+     "a0083",
+     "a0086",
+     "a0162",
+     "a0175",
+     "a0293"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2060",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0060",
+     "a0072",
+     "a0201",
+     "a0207",
+     "a0264",
+     "a0368"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2068",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0065",
+     "a0309",
+     "a0390",
+     "a0466",
+     "a0467",
+     "a0518"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2075",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0102",
+     "a0155",
+     "a0316",
+     "a0322",
+     "a0362",
+     "a0504",
+     "a0531"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2081",
+    "type": "inference_query",
+    "recall": 0.75,
+    "articles": [
+     "a0014",
+     "a0015",
+     "a0033",
+     "a0042",
+     "a0237"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2085",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0043",
+     "a0046",
+     "a0075",
+     "a0215",
+     "a0397",
+     "a0502"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q2097",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0042",
+     "a0098",
+     "a0237"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2099",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0043",
+     "a0048",
+     "a0116",
+     "a0485",
+     "a0516",
+     "a0526",
+     "a0576",
+     "a0581"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q2110",
+    "type": "temporal_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0011",
+     "a0030",
+     "a0272"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2118",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0086",
+     "a0121",
+     "a0226",
+     "a0305"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2124",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0194",
+     "a0245",
+     "a0273",
+     "a0274",
+     "a0341",
+     "a0441"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2129",
+    "type": "temporal_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0015",
+     "a0098",
+     "a0116",
+     "a0199",
+     "a0237",
+     "a0514"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2132",
+    "type": "inference_query",
+    "recall": 1.0,
+    "articles": [
+     "a0010",
+     "a0031",
+     "a0083",
+     "a0121",
+     "a0162",
+     "a0293",
+     "a0305"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2144",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0048",
+     "a0054",
+     "a0333",
+     "a0415",
+     "a0416",
+     "a0516"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2153",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0022",
+     "a0176",
+     "a0407",
+     "a0492",
+     "a0493"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2159",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0025",
+     "a0257",
+     "a0335",
+     "a0456",
+     "a0488",
+     "a0543",
+     "a0580"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q2162",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0011",
+     "a0043",
+     "a0216",
+     "a0520",
+     "a0537",
+     "a0540"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q2164",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0108",
+     "a0316",
+     "a0322",
+     "a0400",
+     "a0504",
+     "a0531"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q2214",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0026",
+     "a0027",
+     "a0116",
+     "a0161",
+     "a0256",
+     "a0514",
+     "a0580"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2242",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0233",
+     "a0234",
+     "a0257",
+     "a0385",
+     "a0410",
+     "a0543",
+     "a0599"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q2245",
+    "type": "comparison_query",
+    "recall": 0.0,
+    "articles": [
+     "a0011",
+     "a0099",
+     "a0116",
+     "a0301",
+     "a0334",
+     "a0508"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2250",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0010",
+     "a0053",
+     "a0086",
+     "a0121",
+     "a0162",
+     "a0293",
+     "a0305"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2263",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0025",
+     "a0136",
+     "a0153",
+     "a0257",
+     "a0313",
+     "a0498",
+     "a0543"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q2279",
+    "type": "temporal_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0116",
+     "a0237",
+     "a0243",
+     "a0256"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2293",
+    "type": "inference_query",
+    "recall": 1.0,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0011",
+     "a0030",
+     "a0075",
+     "a0374"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2298",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0042",
+     "a0170",
+     "a0299",
+     "a0355"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2300",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0102",
+     "a0108",
+     "a0316",
+     "a0322",
+     "a0400",
+     "a0504",
+     "a0531"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q2302",
+    "type": "inference_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0011",
+     "a0047",
+     "a0048",
+     "a0054",
+     "a0160",
+     "a0248",
+     "a0332"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2304",
+    "type": "inference_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0053",
+     "a0086",
+     "a0162",
+     "a0175",
+     "a0293"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2310",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0030",
+     "a0053",
+     "a0293",
+     "a0374",
+     "a0375",
+     "a0582"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2314",
+    "type": "inference_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0030",
+     "a0031",
+     "a0086",
+     "a0162",
+     "a0175"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2319",
+    "type": "temporal_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0116",
+     "a0160",
+     "a0237",
+     "a0334"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2321",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0014",
+     "a0015",
+     "a0042",
+     "a0075",
+     "a0170",
+     "a0355"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2351",
+    "type": "temporal_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0014",
+     "a0033",
+     "a0237",
+     "a0248",
+     "a0372",
+     "a0396"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2352",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0048",
+     "a0049",
+     "a0054",
+     "a0116",
+     "a0333",
+     "a0365"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2361",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0043",
+     "a0116",
+     "a0199",
+     "a0216",
+     "a0332",
+     "a0485",
+     "a0536",
+     "a0580",
+     "a0581"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q2397",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0011",
+     "a0030",
+     "a0031"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2400",
+    "type": "inference_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0042",
+     "a0161",
+     "a0237",
+     "a0580"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2406",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0091",
+     "a0104",
+     "a0222",
+     "a0250",
+     "a0567",
+     "a0595"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2415",
+    "type": "temporal_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0169",
+     "a0213",
+     "a0354",
+     "a0452",
+     "a0524",
+     "a0550"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2419",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0102",
+     "a0108",
+     "a0155",
+     "a0316",
+     "a0322"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q2431",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0100",
+     "a0132",
+     "a0244",
+     "a0341",
+     "a0342",
+     "a0535"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2432",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0081",
+     "a0094",
+     "a0165",
+     "a0382",
+     "a0383",
+     "a0562",
+     "a0563"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2437",
+    "type": "inference_query",
+    "recall": 1.0,
+    "articles": [
+     "a0027",
+     "a0116",
+     "a0278",
+     "a0332",
+     "a0333",
+     "a0334",
+     "a0415"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2439",
+    "type": "inference_query",
+    "recall": 1.0,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0011",
+     "a0030",
+     "a0075",
+     "a0334",
+     "a0488"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2441",
+    "type": "temporal_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0015",
+     "a0032",
+     "a0033",
+     "a0160",
+     "a0237",
+     "a0514"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2453",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0063",
+     "a0064",
+     "a0132",
+     "a0184",
+     "a0257",
+     "a0371",
+     "a0543"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q2461",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0022",
+     "a0023",
+     "a0176",
+     "a0492",
+     "a0493"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2465",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0084",
+     "a0182",
+     "a0191",
+     "a0234",
+     "a0410",
+     "a0463",
+     "a0599"
+    ],
+    "refused": true
+   },
+   {
+    "qid": "q2467",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0015",
+     "a0116",
+     "a0337",
+     "a0338",
+     "a0514",
+     "a0581"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2496",
+    "type": "inference_query",
+    "recall": 1.0,
+    "articles": [
+     "a0208",
+     "a0209",
+     "a0210",
+     "a0244",
+     "a0283",
+     "a0451"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2513",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0118",
+     "a0120",
+     "a0422"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2519",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0025",
+     "a0199",
+     "a0267",
+     "a0448",
+     "a0598",
+     "a0599"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2537",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0028",
+     "a0087",
+     "a0298",
+     "a0357",
+     "a0485",
+     "a0582"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2548",
+    "type": "inference_query",
+    "recall": 1.0,
+    "articles": [
+     "a0071",
+     "a0072",
+     "a0202",
+     "a0432"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2555",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0134",
+     "a0135",
+     "a0138",
+     "a0218",
+     "a0412"
+    ],
+    "refused": false
+   }
+  ]
+ },
+ "rag": {
+  "system": "rag",
+  "n": 300,
+  "recall_mean": 0.6226,
+  "all_gold_found": 0.32,
+  "by_type": {
+   "comparison_query": {
+    "recall": 0.6644,
+    "all_gold_found": 0.4133,
+    "n": 75
+   },
+   "inference_query": {
+    "recall": 0.5367,
+    "all_gold_found": 0.1333,
+    "n": 75
+   },
+   "temporal_query": {
+    "recall": 0.6667,
+    "all_gold_found": 0.4133,
+    "n": 75
+   }
+  },
+  "refusal_rate": {
+   "comparison_query": 0,
+   "inference_query": 0,
+   "null_query": 0,
+   "temporal_query": 0
+  },
+  "graph_ms_mean": 0,
+  "select_ms_p50": 0.5,
+  "rows": [
+   {
+    "qid": "q0008",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0047",
+     "a0048",
+     "a0099"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0009",
+    "type": "inference_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0237",
+     "a0256"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0023",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0018",
+     "a0036",
+     "a0159",
+     "a0360"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0026",
+    "type": "temporal_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0042",
+     "a0170",
+     "a0237",
+     "a0299"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0048",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0085",
+     "a0182",
+     "a0217",
+     "a0456",
+     "a0485"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0059",
+    "type": "comparison_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0014",
+     "a0170",
+     "a0237",
+     "a0355"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0069",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0000",
+     "a0090",
+     "a0091",
+     "a0104",
+     "a0222",
+     "a0521",
+     "a0600"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0074",
+    "type": "inference_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0101",
+     "a0152",
+     "a0344",
+     "a0543"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0078",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0009",
+     "a0031",
+     "a0083",
+     "a0086",
+     "a0175",
+     "a0226",
+     "a0293"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0081",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0071",
+     "a0072",
+     "a0202",
+     "a0264",
+     "a0432"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0084",
+    "type": "temporal_query",
+    "recall": 0.5,
+    "articles": [
+     "a0037",
+     "a0144"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0107",
+    "type": "inference_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0237",
+     "a0256"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0114",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0075",
+     "a0181",
+     "a0182"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0121",
+    "type": "inference_query",
+    "recall": 0.0,
+    "articles": [
+     "a0049",
+     "a0074",
+     "a0075",
+     "a0116",
+     "a0199",
+     "a0250",
+     "a0334",
+     "a0514",
+     "a0536"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0125",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0043",
+     "a0136",
+     "a0243",
+     "a0262",
+     "a0436"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0134",
+    "type": "inference_query",
+    "recall": 1.0,
+    "articles": [
+     "a0027",
+     "a0054",
+     "a0312",
+     "a0332",
+     "a0333"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0136",
+    "type": "inference_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0003",
+     "a0058",
+     "a0149",
+     "a0275",
+     "a0500"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0150",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0033",
+     "a0075",
+     "a0181",
+     "a0256",
+     "a0312",
+     "a0580",
+     "a0581"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0160",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0049",
+     "a0182",
+     "a0217",
+     "a0398",
+     "a0430",
+     "a0456"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0169",
+    "type": "temporal_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0033",
+     "a0116",
+     "a0126",
+     "a0237",
+     "a0334"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0175",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0155",
+     "a0244",
+     "a0258",
+     "a0344",
+     "a0582"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0176",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0170",
+     "a0299",
+     "a0344",
+     "a0355"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0181",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0014",
+     "a0015",
+     "a0237"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0205",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0044",
+     "a0046",
+     "a0059",
+     "a0272",
+     "a0381"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0208",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0010",
+     "a0043",
+     "a0073",
+     "a0074",
+     "a0075",
+     "a0099",
+     "a0237",
+     "a0338",
+     "a0581"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0213",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0024",
+     "a0031",
+     "a0043",
+     "a0153",
+     "a0248",
+     "a0267",
+     "a0335",
+     "a0398",
+     "a0486"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0225",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0027",
+     "a0038",
+     "a0267",
+     "a0312"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0227",
+    "type": "temporal_query",
+    "recall": 0.0,
+    "articles": [
+     "a0025",
+     "a0073",
+     "a0111",
+     "a0217",
+     "a0413",
+     "a0485",
+     "a0486"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0240",
+    "type": "temporal_query",
+    "recall": 0.5,
+    "articles": [
+     "a0200",
+     "a0202"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0243",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0158",
+     "a0270",
+     "a0467",
+     "a0569"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0244",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0145",
+     "a0146",
+     "a0197",
+     "a0198",
+     "a0317",
+     "a0552",
+     "a0553"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0245",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0231",
+     "a0288",
+     "a0290",
+     "a0344"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0262",
+    "type": "inference_query",
+    "recall": 0.25,
+    "articles": [
+     "a0011",
+     "a0027",
+     "a0048",
+     "a0160",
+     "a0248",
+     "a0272",
+     "a0312",
+     "a0334"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0263",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0252",
+     "a0253",
+     "a0418"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0267",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0050",
+     "a0214"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0270",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0031",
+     "a0043",
+     "a0075",
+     "a0086",
+     "a0097",
+     "a0116",
+     "a0581"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0274",
+    "type": "inference_query",
+    "recall": 0.25,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0086",
+     "a0121",
+     "a0175"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0287",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0028",
+     "a0074",
+     "a0087",
+     "a0125",
+     "a0298",
+     "a0357",
+     "a0485"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0294",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0021",
+     "a0044",
+     "a0046",
+     "a0174",
+     "a0295",
+     "a0559"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0298",
+    "type": "comparison_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0031",
+     "a0053",
+     "a0083",
+     "a0175",
+     "a0293"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0302",
+    "type": "comparison_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0031",
+     "a0053",
+     "a0083",
+     "a0086",
+     "a0175",
+     "a0293"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0305",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0235",
+     "a0250",
+     "a0308",
+     "a0520",
+     "a0521",
+     "a0527",
+     "a0567"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0307",
+    "type": "temporal_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0210",
+     "a0244"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0308",
+    "type": "temporal_query",
+    "recall": 0.5,
+    "articles": [
+     "a0013",
+     "a0204",
+     "a0315",
+     "a0370",
+     "a0395",
+     "a0546",
+     "a0571"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0332",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0027",
+     "a0031",
+     "a0086",
+     "a0162",
+     "a0175",
+     "a0226"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0334",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0075",
+     "a0116",
+     "a0215",
+     "a0430",
+     "a0485",
+     "a0581"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0350",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0044",
+     "a0154",
+     "a0193",
+     "a0328",
+     "a0381",
+     "a0461",
+     "a0523"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0374",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0099",
+     "a0153",
+     "a0248",
+     "a0396",
+     "a0496",
+     "a0580"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0380",
+    "type": "temporal_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0042",
+     "a0170",
+     "a0237",
+     "a0299",
+     "a0355"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0388",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0135",
+     "a0336",
+     "a0442",
+     "a0486"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0403",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0005",
+     "a0006",
+     "a0362"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0416",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0136",
+     "a0269"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0422",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0010",
+     "a0031",
+     "a0053",
+     "a0083",
+     "a0175"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0425",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0044",
+     "a0059",
+     "a0208",
+     "a0209",
+     "a0244",
+     "a0344"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0433",
+    "type": "comparison_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0031",
+     "a0053",
+     "a0083",
+     "a0086",
+     "a0162",
+     "a0293"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0439",
+    "type": "comparison_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0031",
+     "a0053",
+     "a0083",
+     "a0162",
+     "a0175",
+     "a0293"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0441",
+    "type": "inference_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0033",
+     "a0126",
+     "a0237",
+     "a0334"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0451",
+    "type": "temporal_query",
+    "recall": 0.0,
+    "articles": [
+     "a0041",
+     "a0535"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0456",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0038",
+     "a0048",
+     "a0161",
+     "a0268",
+     "a0312",
+     "a0313",
+     "a0365"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0460",
+    "type": "inference_query",
+    "recall": 1.0,
+    "articles": [
+     "a0021",
+     "a0045",
+     "a0046",
+     "a0059",
+     "a0174",
+     "a0295"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0461",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0028",
+     "a0087",
+     "a0125",
+     "a0298",
+     "a0357",
+     "a0485",
+     "a0503",
+     "a0532"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0469",
+    "type": "inference_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0033",
+     "a0048",
+     "a0116",
+     "a0334"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0479",
+    "type": "inference_query",
+    "recall": 1.0,
+    "articles": [
+     "a0054",
+     "a0332",
+     "a0333",
+     "a0415",
+     "a0516"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0481",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0061",
+     "a0201",
+     "a0207",
+     "a0497"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0491",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0199",
+     "a0216",
+     "a0286",
+     "a0318",
+     "a0319",
+     "a0420",
+     "a0514",
+     "a0537"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0492",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0031",
+     "a0083",
+     "a0086",
+     "a0175",
+     "a0226",
+     "a0529"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0494",
+    "type": "inference_query",
+    "recall": 1.0,
+    "articles": [
+     "a0514",
+     "a0547",
+     "a0548"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0497",
+    "type": "comparison_query",
+    "recall": 0.0,
+    "articles": [
+     "a0074",
+     "a0357",
+     "a0503"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0502",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0375",
+     "a0485",
+     "a0530",
+     "a0581"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0506",
+    "type": "inference_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0042",
+     "a0075",
+     "a0116",
+     "a0170",
+     "a0301"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0508",
+    "type": "temporal_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0031",
+     "a0053",
+     "a0083",
+     "a0162",
+     "a0175",
+     "a0293"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0510",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0031",
+     "a0053",
+     "a0083",
+     "a0162",
+     "a0175",
+     "a0226"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0511",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0084",
+     "a0130",
+     "a0153",
+     "a0392",
+     "a0582"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0521",
+    "type": "inference_query",
+    "recall": 0.25,
+    "articles": [
+     "a0048",
+     "a0099"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0544",
+    "type": "inference_query",
+    "recall": 0.25,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0237",
+     "a0334"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0559",
+    "type": "temporal_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0031",
+     "a0053",
+     "a0083",
+     "a0086",
+     "a0121",
+     "a0162",
+     "a0293"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0582",
+    "type": "temporal_query",
+    "recall": 0.5,
+    "articles": [
+     "a0180"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0585",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0235",
+     "a0250",
+     "a0520",
+     "a0521",
+     "a0527"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0600",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0239",
+     "a0427"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0601",
+    "type": "temporal_query",
+    "recall": 0.0,
+    "articles": [
+     "a0013",
+     "a0129",
+     "a0204",
+     "a0315",
+     "a0546"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0608",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0307"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0610",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0169",
+     "a0354",
+     "a0524"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0617",
+    "type": "inference_query",
+    "recall": 1.0,
+    "articles": [
+     "a0021",
+     "a0044",
+     "a0046",
+     "a0059",
+     "a0295"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0625",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0233",
+     "a0234",
+     "a0248",
+     "a0262",
+     "a0458",
+     "a0520",
+     "a0599"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0628",
+    "type": "comparison_query",
+    "recall": 0.0,
+    "articles": [
+     "a0037",
+     "a0144"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0633",
+    "type": "temporal_query",
+    "recall": 0.5,
+    "articles": [
+     "a0189",
+     "a0363"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0634",
+    "type": "temporal_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0031",
+     "a0175",
+     "a0226",
+     "a0582"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0638",
+    "type": "comparison_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0033",
+     "a0099",
+     "a0115"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0647",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0048",
+     "a0116",
+     "a0163",
+     "a0191",
+     "a0332",
+     "a0496",
+     "a0516"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0651",
+    "type": "inference_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0024",
+     "a0033",
+     "a0115",
+     "a0141",
+     "a0256",
+     "a0304"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0652",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0169",
+     "a0354",
+     "a0524"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0653",
+    "type": "inference_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0042",
+     "a0170",
+     "a0299",
+     "a0355"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0659",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0092",
+     "a0152",
+     "a0330",
+     "a0543"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0680",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0075",
+     "a0116",
+     "a0338",
+     "a0415",
+     "a0485",
+     "a0581"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0683",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0073",
+     "a0182",
+     "a0306",
+     "a0410",
+     "a0463"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0685",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0312",
+     "a0313",
+     "a0457"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0687",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0025",
+     "a0032",
+     "a0170",
+     "a0237",
+     "a0333",
+     "a0372",
+     "a0415",
+     "a0520",
+     "a0526",
+     "a0607"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0689",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0024",
+     "a0248",
+     "a0413",
+     "a0457",
+     "a0564"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0699",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0079",
+     "a0155",
+     "a0258",
+     "a0344",
+     "a0353"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0702",
+    "type": "inference_query",
+    "recall": 0.0,
+    "articles": [
+     "a0003",
+     "a0035",
+     "a0316",
+     "a0344"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0707",
+    "type": "inference_query",
+    "recall": 1.0,
+    "articles": [
+     "a0062",
+     "a0359",
+     "a0368",
+     "a0522"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0709",
+    "type": "temporal_query",
+    "recall": 0.5,
+    "articles": [
+     "a0024",
+     "a0025",
+     "a0153"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0722",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0071",
+     "a0072",
+     "a0207",
+     "a0264"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0727",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0025",
+     "a0498",
+     "a0505",
+     "a0506"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0736",
+    "type": "temporal_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0031",
+     "a0053",
+     "a0083",
+     "a0162",
+     "a0293"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0744",
+    "type": "temporal_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0031",
+     "a0083",
+     "a0175",
+     "a0226",
+     "a0582"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0761",
+    "type": "inference_query",
+    "recall": 0.75,
+    "articles": [
+     "a0010",
+     "a0031",
+     "a0083",
+     "a0086",
+     "a0175",
+     "a0226",
+     "a0293"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0764",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0111",
+     "a0267",
+     "a0335",
+     "a0486"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0780",
+    "type": "inference_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0115",
+     "a0237",
+     "a0301"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0815",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0018",
+     "a0036",
+     "a0360"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0818",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0084",
+     "a0138",
+     "a0233",
+     "a0234",
+     "a0410"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0822",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0075",
+     "a0116",
+     "a0230",
+     "a0334",
+     "a0373",
+     "a0514",
+     "a0536",
+     "a0537"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0825",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0047",
+     "a0048",
+     "a0126",
+     "a0334"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0826",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0076",
+     "a0135",
+     "a0218",
+     "a0486"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0833",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0149",
+     "a0275",
+     "a0288",
+     "a0394"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0834",
+    "type": "inference_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0027",
+     "a0278",
+     "a0332"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0840",
+    "type": "comparison_query",
+    "recall": 0.0,
+    "articles": [
+     "a0037",
+     "a0144"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0841",
+    "type": "temporal_query",
+    "recall": 0.0,
+    "articles": [
+     "a0013",
+     "a0204",
+     "a0315",
+     "a0546"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0845",
+    "type": "inference_query",
+    "recall": 1.0,
+    "articles": [
+     "a0047",
+     "a0048",
+     "a0099"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0866",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0073",
+     "a0111",
+     "a0217",
+     "a0486"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0871",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0470",
+     "a0471"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0885",
+    "type": "inference_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0083",
+     "a0086",
+     "a0175",
+     "a0226",
+     "a0293"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0891",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0239",
+     "a0309",
+     "a0427",
+     "a0605"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0904",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0053",
+     "a0083",
+     "a0086",
+     "a0175",
+     "a0293",
+     "a0305"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0909",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0028",
+     "a0074",
+     "a0087",
+     "a0112",
+     "a0125",
+     "a0357",
+     "a0485",
+     "a0503",
+     "a0582"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0965",
+    "type": "comparison_query",
+    "recall": 0.0,
+    "articles": [
+     "a0044",
+     "a0045",
+     "a0046",
+     "a0174",
+     "a0295",
+     "a0559"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0972",
+    "type": "inference_query",
+    "recall": 0.75,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0031",
+     "a0053",
+     "a0083",
+     "a0086",
+     "a0175",
+     "a0226"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0987",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0041",
+     "a0088",
+     "a0203"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0989",
+    "type": "temporal_query",
+    "recall": 0.5,
+    "articles": [
+     "a0056",
+     "a0057",
+     "a0515",
+     "a0553"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q0999",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0002",
+     "a0033",
+     "a0075",
+     "a0116",
+     "a0237",
+     "a0256",
+     "a0401"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1000",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0058",
+     "a0316",
+     "a0317",
+     "a0344",
+     "a0386"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1007",
+    "type": "temporal_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0237"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1014",
+    "type": "inference_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0042",
+     "a0237"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1015",
+    "type": "temporal_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0047",
+     "a0048",
+     "a0099"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1018",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0025",
+     "a0073",
+     "a0076",
+     "a0138",
+     "a0233",
+     "a0234"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1032",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0011",
+     "a0033",
+     "a0038",
+     "a0334",
+     "a0367",
+     "a0514",
+     "a0537",
+     "a0580"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1041",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0039",
+     "a0098",
+     "a0457",
+     "a0498",
+     "a0528",
+     "a0564"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1046",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0049",
+     "a0074",
+     "a0116",
+     "a0199",
+     "a0334"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1062",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0094",
+     "a0165",
+     "a0514",
+     "a0559"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1065",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0201",
+     "a0497"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1069",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0061",
+     "a0554"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1072",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0042",
+     "a0170",
+     "a0355"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1077",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0233",
+     "a0247"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1082",
+    "type": "comparison_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0031",
+     "a0053",
+     "a0086",
+     "a0162"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1084",
+    "type": "inference_query",
+    "recall": 0.25,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0083",
+     "a0086",
+     "a0175",
+     "a0226",
+     "a0293"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1094",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0030",
+     "a0043",
+     "a0099",
+     "a0239",
+     "a0312",
+     "a0458",
+     "a0516"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1095",
+    "type": "inference_query",
+    "recall": 0.25,
+    "articles": [
+     "a0031",
+     "a0053",
+     "a0083",
+     "a0086",
+     "a0162"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1101",
+    "type": "inference_query",
+    "recall": 0.25,
+    "articles": [
+     "a0061",
+     "a0062",
+     "a0368"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1104",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0165",
+     "a0213",
+     "a0452",
+     "a0453",
+     "a0550",
+     "a0591"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1114",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0031",
+     "a0043",
+     "a0097",
+     "a0116",
+     "a0199",
+     "a0332",
+     "a0338",
+     "a0581"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1116",
+    "type": "inference_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0031",
+     "a0083",
+     "a0086",
+     "a0226",
+     "a0305"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1125",
+    "type": "comparison_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0014",
+     "a0170",
+     "a0237"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1143",
+    "type": "comparison_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0033",
+     "a0126",
+     "a0334"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1160",
+    "type": "temporal_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0028",
+     "a0074",
+     "a0125",
+     "a0298",
+     "a0357",
+     "a0485"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1162",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0084",
+     "a0136",
+     "a0234",
+     "a0313",
+     "a0410"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1170",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0031",
+     "a0083",
+     "a0086",
+     "a0175",
+     "a0293"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1177",
+    "type": "comparison_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0106",
+     "a0141",
+     "a0304"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1183",
+    "type": "inference_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0161",
+     "a0237"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1203",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0031",
+     "a0175",
+     "a0226",
+     "a0305"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1205",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0014",
+     "a0015",
+     "a0033",
+     "a0237"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1213",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0018",
+     "a0036",
+     "a0360"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1217",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0098",
+     "a0271",
+     "a0313",
+     "a0380"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1229",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0001",
+     "a0028",
+     "a0485"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1232",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0000",
+     "a0320",
+     "a0404",
+     "a0520"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1239",
+    "type": "temporal_query",
+    "recall": 0.5,
+    "articles": [
+     "a0106"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1242",
+    "type": "temporal_query",
+    "recall": 0.5,
+    "articles": [
+     "a0189",
+     "a0363"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1244",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0010",
+     "a0061",
+     "a0079",
+     "a0132",
+     "a0133",
+     "a0322",
+     "a0344",
+     "a0531"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1245",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0015",
+     "a0025",
+     "a0153",
+     "a0315",
+     "a0318",
+     "a0335",
+     "a0485"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1259",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0320",
+     "a0404"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1260",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0013",
+     "a0187",
+     "a0444",
+     "a0546"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1263",
+    "type": "inference_query",
+    "recall": 1.0,
+    "articles": [
+     "a0133",
+     "a0246",
+     "a0409"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1281",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0001",
+     "a0253",
+     "a0321",
+     "a0332",
+     "a0410",
+     "a0485",
+     "a0602"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1284",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0194",
+     "a0245"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1285",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0031",
+     "a0086",
+     "a0121",
+     "a0175",
+     "a0226"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1288",
+    "type": "temporal_query",
+    "recall": 0.0,
+    "articles": [
+     "a0091",
+     "a0104",
+     "a0287",
+     "a0520",
+     "a0576"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1310",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0219",
+     "a0315",
+     "a0370",
+     "a0571"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1316",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0063",
+     "a0064",
+     "a0133",
+     "a0246",
+     "a0371"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1329",
+    "type": "inference_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0237",
+     "a0299",
+     "a0355"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1343",
+    "type": "inference_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0042",
+     "a0237",
+     "a0299"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1345",
+    "type": "temporal_query",
+    "recall": 0.5,
+    "articles": [
+     "a0018",
+     "a0036",
+     "a0159",
+     "a0360"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1365",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0132",
+     "a0206",
+     "a0207",
+     "a0330"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1366",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0025",
+     "a0153",
+     "a0234",
+     "a0410",
+     "a0498",
+     "a0599"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1392",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0003",
+     "a0056",
+     "a0145",
+     "a0149",
+     "a0198",
+     "a0316",
+     "a0344",
+     "a0515"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1415",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0010",
+     "a0031",
+     "a0130",
+     "a0162",
+     "a0226",
+     "a0334",
+     "a0458",
+     "a0511"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1422",
+    "type": "temporal_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0031",
+     "a0083",
+     "a0162",
+     "a0175",
+     "a0226",
+     "a0293"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1438",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0410",
+     "a0599"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1441",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0042",
+     "a0237"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1463",
+    "type": "temporal_query",
+    "recall": 0.0,
+    "articles": [
+     "a0072"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1488",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0011",
+     "a0054",
+     "a0338",
+     "a0485",
+     "a0581",
+     "a0608"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1520",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0014",
+     "a0015",
+     "a0237"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1522",
+    "type": "inference_query",
+    "recall": 0.25,
+    "articles": [
+     "a0009",
+     "a0083",
+     "a0086",
+     "a0121",
+     "a0175",
+     "a0226",
+     "a0305"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1531",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0085",
+     "a0127",
+     "a0171",
+     "a0182",
+     "a0410",
+     "a0485"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1532",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0246",
+     "a0307",
+     "a0482"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1548",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0154",
+     "a0265",
+     "a0266",
+     "a0310",
+     "a0578"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1553",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0049",
+     "a0050"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1570",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0027",
+     "a0048",
+     "a0161",
+     "a0191",
+     "a0268",
+     "a0580"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1577",
+    "type": "inference_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0116",
+     "a0170",
+     "a0256",
+     "a0299"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1578",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0038",
+     "a0181",
+     "a0334",
+     "a0448",
+     "a0458",
+     "a0580"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1601",
+    "type": "inference_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0031",
+     "a0086",
+     "a0162",
+     "a0175",
+     "a0226",
+     "a0355",
+     "a0529"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1614",
+    "type": "inference_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0033",
+     "a0042",
+     "a0050",
+     "a0334",
+     "a0355",
+     "a0401",
+     "a0468"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1618",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0033",
+     "a0066",
+     "a0111",
+     "a0181",
+     "a0234",
+     "a0321"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1635",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0043",
+     "a0075",
+     "a0465"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1642",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0086",
+     "a0121",
+     "a0175",
+     "a0226"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1647",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0031",
+     "a0086",
+     "a0121",
+     "a0175",
+     "a0226"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1648",
+    "type": "comparison_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0054",
+     "a0332",
+     "a0333",
+     "a0415",
+     "a0516"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1658",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0012",
+     "a0013",
+     "a0546"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1664",
+    "type": "temporal_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0175",
+     "a0226",
+     "a0293",
+     "a0582"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1684",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0199",
+     "a0230",
+     "a0239",
+     "a0338",
+     "a0536"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1688",
+    "type": "inference_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0030",
+     "a0031",
+     "a0083",
+     "a0162",
+     "a0175",
+     "a0226",
+     "a0374"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1707",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0215",
+     "a0321",
+     "a0536",
+     "a0581"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1717",
+    "type": "comparison_query",
+    "recall": 0.0,
+    "articles": [
+     "a0011",
+     "a0026",
+     "a0043",
+     "a0256",
+     "a0508",
+     "a0586",
+     "a0593"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1722",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0166",
+     "a0171",
+     "a0172",
+     "a0493"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1728",
+    "type": "inference_query",
+    "recall": 0.25,
+    "articles": [
+     "a0010",
+     "a0031",
+     "a0083",
+     "a0162",
+     "a0175",
+     "a0226",
+     "a0334"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1732",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0363",
+     "a0468",
+     "a0518"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1738",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0132",
+     "a0151",
+     "a0184",
+     "a0246"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1742",
+    "type": "inference_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0115",
+     "a0237"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1744",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0199",
+     "a0318",
+     "a0319",
+     "a0514"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1752",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0043",
+     "a0075",
+     "a0181",
+     "a0581"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1763",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0031",
+     "a0086",
+     "a0162",
+     "a0175",
+     "a0226"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1771",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0130",
+     "a0226",
+     "a0262",
+     "a0436",
+     "a0511"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1779",
+    "type": "temporal_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0115",
+     "a0237"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1780",
+    "type": "temporal_query",
+    "recall": 0.5,
+    "articles": [
+     "a0200",
+     "a0202"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1809",
+    "type": "temporal_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0237"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1815",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0165",
+     "a0213",
+     "a0452",
+     "a0453",
+     "a0550",
+     "a0591"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1819",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0042",
+     "a0170",
+     "a0355"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1821",
+    "type": "inference_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0048",
+     "a0054",
+     "a0099",
+     "a0332",
+     "a0516"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1833",
+    "type": "temporal_query",
+    "recall": 0.5,
+    "articles": [
+     "a0381"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1878",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0120",
+     "a0316",
+     "a0344"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1919",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0043",
+     "a0075",
+     "a0239",
+     "a0448",
+     "a0458",
+     "a0532",
+     "a0550",
+     "a0598"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1933",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0116",
+     "a0287",
+     "a0526"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1941",
+    "type": "inference_query",
+    "recall": 0.25,
+    "articles": [
+     "a0015",
+     "a0042",
+     "a0170",
+     "a0299",
+     "a0355"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1954",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0033",
+     "a0043",
+     "a0075",
+     "a0116",
+     "a0199",
+     "a0216",
+     "a0332",
+     "a0516"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1961",
+    "type": "inference_query",
+    "recall": 0.75,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0031",
+     "a0083",
+     "a0175",
+     "a0226",
+     "a0293"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1979",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0061",
+     "a0554"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1981",
+    "type": "temporal_query",
+    "recall": 0.5,
+    "articles": [
+     "a0009",
+     "a0031",
+     "a0053",
+     "a0083",
+     "a0175",
+     "a0226",
+     "a0293"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1982",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0042",
+     "a0237",
+     "a0299",
+     "a0355"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q1992",
+    "type": "comparison_query",
+    "recall": 0.0,
+    "articles": [
+     "a0275",
+     "a0290",
+     "a0343"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2004",
+    "type": "comparison_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0014",
+     "a0015",
+     "a0237"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2009",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0077",
+     "a0606"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2014",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0031",
+     "a0053",
+     "a0083",
+     "a0086",
+     "a0293"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2020",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0191"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2023",
+    "type": "inference_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0009",
+     "a0031",
+     "a0053",
+     "a0162",
+     "a0170",
+     "a0175",
+     "a0299"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2026",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0139",
+     "a0233",
+     "a0234"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2037",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0238",
+     "a0239",
+     "a0472"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2046",
+    "type": "comparison_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0031",
+     "a0083",
+     "a0086",
+     "a0175",
+     "a0293"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2060",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0072",
+     "a0201",
+     "a0207",
+     "a0264"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2068",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0309",
+     "a0466",
+     "a0467"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2075",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0003",
+     "a0316",
+     "a0362",
+     "a0437",
+     "a0500"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2081",
+    "type": "inference_query",
+    "recall": 0.75,
+    "articles": [
+     "a0014",
+     "a0015",
+     "a0033",
+     "a0042",
+     "a0237"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2085",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0046",
+     "a0075",
+     "a0215",
+     "a0397",
+     "a0502"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2097",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0042",
+     "a0237"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2099",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0043",
+     "a0048",
+     "a0116",
+     "a0485",
+     "a0516",
+     "a0526",
+     "a0576",
+     "a0581"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2110",
+    "type": "temporal_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0031",
+     "a0083",
+     "a0175",
+     "a0226",
+     "a0293"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2118",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0086",
+     "a0121",
+     "a0226",
+     "a0305"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2124",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0137",
+     "a0273",
+     "a0274"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2129",
+    "type": "temporal_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0015",
+     "a0116",
+     "a0199",
+     "a0237"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2132",
+    "type": "inference_query",
+    "recall": 1.0,
+    "articles": [
+     "a0010",
+     "a0031",
+     "a0083",
+     "a0121",
+     "a0162",
+     "a0226",
+     "a0293",
+     "a0305"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2144",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0054",
+     "a0332",
+     "a0333",
+     "a0415",
+     "a0416",
+     "a0516"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2153",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0492",
+     "a0493"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2159",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0025",
+     "a0218",
+     "a0335",
+     "a0456",
+     "a0485",
+     "a0488",
+     "a0580"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2162",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0011",
+     "a0043",
+     "a0520",
+     "a0537",
+     "a0540"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2164",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0076",
+     "a0124",
+     "a0180",
+     "a0335",
+     "a0367",
+     "a0385",
+     "a0537",
+     "a0557"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2214",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0026",
+     "a0027",
+     "a0099",
+     "a0161",
+     "a0580"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2242",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0233",
+     "a0234",
+     "a0385",
+     "a0410",
+     "a0599"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2245",
+    "type": "comparison_query",
+    "recall": 0.0,
+    "articles": [
+     "a0011",
+     "a0043",
+     "a0116",
+     "a0301",
+     "a0334",
+     "a0508"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2250",
+    "type": "inference_query",
+    "recall": 0.25,
+    "articles": [
+     "a0010",
+     "a0031",
+     "a0053",
+     "a0086",
+     "a0226"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2263",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0025",
+     "a0107",
+     "a0136",
+     "a0153",
+     "a0313",
+     "a0477",
+     "a0485",
+     "a0498"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2279",
+    "type": "temporal_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0237"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2293",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0083",
+     "a0086",
+     "a0175",
+     "a0226",
+     "a0293"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2298",
+    "type": "comparison_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0170",
+     "a0355"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2300",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0076",
+     "a0078",
+     "a0106",
+     "a0136",
+     "a0385"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2302",
+    "type": "inference_query",
+    "recall": 0.0,
+    "articles": [
+     "a0047",
+     "a0048",
+     "a0099",
+     "a0160",
+     "a0248",
+     "a0312"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2304",
+    "type": "inference_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0010",
+     "a0031",
+     "a0053",
+     "a0086",
+     "a0175",
+     "a0226"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2310",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0053",
+     "a0374",
+     "a0375",
+     "a0582"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2314",
+    "type": "inference_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0030",
+     "a0031",
+     "a0086",
+     "a0162",
+     "a0175",
+     "a0226"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2319",
+    "type": "temporal_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0237"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2321",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0014",
+     "a0170",
+     "a0355"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2351",
+    "type": "temporal_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0237"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2352",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0048",
+     "a0116",
+     "a0365"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2361",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0043",
+     "a0116",
+     "a0199",
+     "a0216",
+     "a0332",
+     "a0485",
+     "a0536",
+     "a0580",
+     "a0581"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2397",
+    "type": "comparison_query",
+    "recall": 0.5,
+    "articles": [
+     "a0031",
+     "a0053",
+     "a0086",
+     "a0162"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2400",
+    "type": "inference_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0237"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2406",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0091",
+     "a0104",
+     "a0320",
+     "a0520",
+     "a0558",
+     "a0584",
+     "a0600"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2415",
+    "type": "temporal_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0169",
+     "a0354",
+     "a0524"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2419",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0154",
+     "a0185",
+     "a0192",
+     "a0227",
+     "a0311",
+     "a0327",
+     "a0453"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2431",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0244",
+     "a0341",
+     "a0342"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2432",
+    "type": "temporal_query",
+    "recall": 0.5,
+    "articles": [
+     "a0081",
+     "a0094",
+     "a0165",
+     "a0382",
+     "a0383",
+     "a0562"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2437",
+    "type": "inference_query",
+    "recall": 0.6666666666666666,
+    "articles": [
+     "a0027",
+     "a0278",
+     "a0332",
+     "a0334"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2439",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0009",
+     "a0010",
+     "a0027",
+     "a0031",
+     "a0083",
+     "a0086",
+     "a0162",
+     "a0175",
+     "a0226",
+     "a0529"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2441",
+    "type": "temporal_query",
+    "recall": 0.3333333333333333,
+    "articles": [
+     "a0015",
+     "a0033",
+     "a0237"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2453",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0063",
+     "a0064",
+     "a0132",
+     "a0184",
+     "a0371"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2461",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0022",
+     "a0023",
+     "a0176"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2465",
+    "type": "null_query",
+    "recall": null,
+    "articles": [
+     "a0410",
+     "a0599"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2467",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0337",
+     "a0338",
+     "a0581"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2496",
+    "type": "inference_query",
+    "recall": 1.0,
+    "articles": [
+     "a0208",
+     "a0209",
+     "a0210",
+     "a0244"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2513",
+    "type": "comparison_query",
+    "recall": 1.0,
+    "articles": [
+     "a0118",
+     "a0120",
+     "a0422"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2519",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0267",
+     "a0448",
+     "a0598",
+     "a0599"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2537",
+    "type": "temporal_query",
+    "recall": 1.0,
+    "articles": [
+     "a0028",
+     "a0074",
+     "a0087",
+     "a0125",
+     "a0298",
+     "a0357",
+     "a0485"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2548",
+    "type": "inference_query",
+    "recall": 0.5,
+    "articles": [
+     "a0072"
+    ],
+    "refused": false
+   },
+   {
+    "qid": "q2555",
+    "type": "temporal_query",
+    "recall": 0.0,
+    "articles": [
+     "a0025",
+     "a0073",
+     "a0111",
+     "a0217",
+     "a0413",
+     "a0486",
+     "a0598"
+    ],
+    "refused": false
+   }
+  ]
+ }
+}

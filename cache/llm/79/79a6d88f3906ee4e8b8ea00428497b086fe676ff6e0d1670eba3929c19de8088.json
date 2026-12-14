@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"Sam Bankman-Fried is the individual on trial for fraud who was previously perceived as credible in the crypto sector.\",\n  \"answer\": \"Sam Bankman-Fried\",\n  \"citations\": [\n    \"a0010:c04\",\n    \"a0175:c01\"\n  ]\n}", "usage": {"in": 3528, "out": 80, "usd": 0.0012584, "latency_s": 0.954, "model": "gemini-3.5-flash-lite"}}

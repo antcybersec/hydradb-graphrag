@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"Both articles indicate that new users or customers of sportsbooks receive welcome bonuses or promotional offers upon registering for an account.\",\n  \"answer\": \"Yes\",\n  \"citations\": [\n    \"a0432:c01\",\n    \"a0433:c08\"\n  ]\n}", "usage": {"in": 3815, "out": 76, "usd": 0.0013345, "latency_s": 0.963, "model": "gemini-3.5-flash-lite"}}

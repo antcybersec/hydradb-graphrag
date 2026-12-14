@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence does not contain an article from The New York Times or The Guardian. Therefore, the information required to answer the question is not available.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3257, "out": 55, "usd": 0.00089675, "latency_s": 35.008, "model": "gemini-3.1-flash-lite"}}

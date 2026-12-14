@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence consists only of TechCrunch articles. There is no mention of The Economic Times or YourStory in the provided text.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3076, "out": 51, "usd": 0.0008455, "latency_s": 1.169, "model": "gemini-3.1-flash-lite"}}

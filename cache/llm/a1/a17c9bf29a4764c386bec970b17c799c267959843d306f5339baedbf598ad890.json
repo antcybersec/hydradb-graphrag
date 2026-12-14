@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence does not contain any article from 'Business Line'. Therefore, it is impossible to evaluate the claims attributed to that publication.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3100, "out": 52, "usd": 0.000853, "latency_s": 1.89, "model": "gemini-3.1-flash-lite"}}

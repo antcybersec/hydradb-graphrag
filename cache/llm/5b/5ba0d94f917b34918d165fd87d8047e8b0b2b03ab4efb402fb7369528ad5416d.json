@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The Fortune article states that the answer ultimately lies with the jury, contradicting the premise that the jury will not play a role. Therefore, the statement is false.\",\n  \"answer\": \"No\",\n  \"citations\": [\n    \"a0031:c00\"\n  ]\n}", "usage": {"in": 3370, "out": 72, "usd": 0.001191, "latency_s": 0.889, "model": "gemini-3.5-flash-lite"}}

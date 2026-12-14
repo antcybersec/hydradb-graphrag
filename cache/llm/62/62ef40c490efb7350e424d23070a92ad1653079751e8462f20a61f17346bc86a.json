@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"Nothing in the provided evidence mentions an individual named Denis Coleman, articles from The Guardian and Forbes, or any financial conferences he attended.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3113, "out": 51, "usd": 0.0010614, "latency_s": 0.879, "model": "gemini-3.5-flash-lite"}}

@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided articles do not contain any information about Shubha Satheesh or her undergraduate studies.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3419, "out": 44, "usd": 0.0011357000000000001, "latency_s": 0.874, "model": "gemini-3.5-flash-lite"}}

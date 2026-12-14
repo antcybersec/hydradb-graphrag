@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence does not contain articles from Sporting News published on November 29, 2023, or December 15, 2023.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3253, "out": 60, "usd": 0.0011259, "latency_s": 1.489, "model": "gemini-3.5-flash-lite"}}

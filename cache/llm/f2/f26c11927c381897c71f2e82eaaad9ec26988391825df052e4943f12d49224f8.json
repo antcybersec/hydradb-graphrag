@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"There is no evidence from The New York Times about David Sutter or his philanthropic efforts, so the information is insufficient.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3303, "out": 48, "usd": 0.0011109000000000002, "latency_s": 0.972, "model": "gemini-3.5-flash-lite"}}

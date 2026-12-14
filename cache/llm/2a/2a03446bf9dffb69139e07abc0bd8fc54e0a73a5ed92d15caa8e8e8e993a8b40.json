@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"There is no Yardbarker article provided in the evidence. Therefore, it is impossible to confirm the claims attributed to that source.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3533, "out": 51, "usd": 0.00095975, "latency_s": 0.912, "model": "gemini-3.1-flash-lite"}}

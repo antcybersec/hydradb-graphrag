@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence does not contain any information regarding a field goal attempt by Jayden Fielding in any article published by Sporting News after October 28, 2023.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 4158, "out": 61, "usd": 0.001131, "latency_s": 1.327, "model": "gemini-3.1-flash-lite"}}

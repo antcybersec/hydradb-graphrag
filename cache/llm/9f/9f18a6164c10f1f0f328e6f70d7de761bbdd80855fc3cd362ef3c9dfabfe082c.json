@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence contains no mentions of Zhemu Soda, The New York Times, or The Guardian, so there is insufficient information to answer the question.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3251, "out": 55, "usd": 0.0011128, "latency_s": 0.835, "model": "gemini-3.5-flash-lite"}}

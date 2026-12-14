@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence does not contain any information about an economic analysis from Bloomberg, agricultural developments from Reuters, or Zimbabwe's finance minister.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3173, "out": 52, "usd": 0.0010819, "latency_s": 0.943, "model": "gemini-3.5-flash-lite"}}

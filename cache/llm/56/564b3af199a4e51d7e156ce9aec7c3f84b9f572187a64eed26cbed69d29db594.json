@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence does not mention any Bloomberg article discussing economic reforms in Bahrain nor any Reuters article about a cultural festival there.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3145, "out": 49, "usd": 0.001066, "latency_s": 0.838, "model": "gemini-3.5-flash-lite"}}

@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+.hydradb/
+vendor/
+data/raw/
+data/index/
+cache/*
+!cache/llm/
+.omc/
+.DS_Store
+*.log

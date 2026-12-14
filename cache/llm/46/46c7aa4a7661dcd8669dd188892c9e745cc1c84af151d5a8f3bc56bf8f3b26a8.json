@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"Caesars Sportsbook is noted by CBSSports.com as offering up to $1,000 in bonus bets for new customers if they lose their first bet.\",\n  \"answer\": \"Caesars Sportsbook\",\n  \"citations\": [\n    \"a0071:c07\"\n  ]\n}", "usage": {"in": 3191, "out": 80, "usd": 0.0011573, "latency_s": 0.98, "model": "gemini-3.5-flash-lite"}}

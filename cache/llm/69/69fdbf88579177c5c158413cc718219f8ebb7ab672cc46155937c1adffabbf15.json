@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence does not mention Beto Casellas or articles from The New York Times and The Wall Street Journal about him.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3390, "out": 50, "usd": 0.0011419999999999998, "latency_s": 0.784, "model": "gemini-3.5-flash-lite"}}

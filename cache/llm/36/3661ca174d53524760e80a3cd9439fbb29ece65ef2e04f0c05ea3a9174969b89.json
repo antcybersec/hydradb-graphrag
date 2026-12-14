@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence does not contain any information regarding Richa Ghosh, her international match performance, or her jersey number.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3982, "out": 48, "usd": 0.0010675, "latency_s": 1.524, "model": "gemini-3.1-flash-lite"}}

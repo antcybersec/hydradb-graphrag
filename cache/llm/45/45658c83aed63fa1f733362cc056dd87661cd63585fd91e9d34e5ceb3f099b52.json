@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"None of the provided evidence mentions Crown Castle, its financial performance, or expansion plans. Therefore, there is insufficient information to answer the question.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3397, "out": 53, "usd": 0.0011516, "latency_s": 1.292, "model": "gemini-3.5-flash-lite"}}

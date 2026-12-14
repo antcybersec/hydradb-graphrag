@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The question names the TechCrunch article, but no evidence blocks are provided from TechCrunch. Therefore, there is insufficient information.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3535, "out": 50, "usd": 0.0011855, "latency_s": 0.899, "model": "gemini-3.5-flash-lite"}}

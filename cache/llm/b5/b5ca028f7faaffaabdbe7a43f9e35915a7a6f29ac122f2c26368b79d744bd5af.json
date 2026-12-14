@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence does not contain any articles from the BBC. Therefore, it is impossible to identify a country described as a rising regional power by the BBC.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 2988, "out": 56, "usd": 0.000831, "latency_s": 3.389, "model": "gemini-3.1-flash-lite"}}

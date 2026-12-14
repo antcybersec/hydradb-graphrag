@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided articles do not contain any information about an individual under 30 accused of building a cryptocurrency exchange's success on falsehoods.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3227, "out": 53, "usd": 0.0011006, "latency_s": 0.962, "model": "gemini-3.5-flash-lite"}}

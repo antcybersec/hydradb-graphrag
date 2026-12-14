@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence does not contain any articles from The Times of India or The Hindu, nor does it mention Renuka Singh or her jersey number.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3914, "out": 54, "usd": 0.0010595, "latency_s": 1.153, "model": "gemini-3.1-flash-lite"}}

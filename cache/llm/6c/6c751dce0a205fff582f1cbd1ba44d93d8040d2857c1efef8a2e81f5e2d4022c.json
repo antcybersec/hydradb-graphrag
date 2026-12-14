@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence does not contain any information about Beto Casellas or a company he leads.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3562, "out": 44, "usd": 0.0009565, "latency_s": 1.042, "model": "gemini-3.1-flash-lite"}}

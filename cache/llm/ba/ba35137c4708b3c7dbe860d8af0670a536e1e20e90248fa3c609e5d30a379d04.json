@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided text snippets do not contain any information regarding BHP Group, projects reported by Bloomberg, or environmental concerns mentioned by Reuters.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3104, "out": 50, "usd": 0.0010562, "latency_s": 0.92, "model": "gemini-3.5-flash-lite"}}

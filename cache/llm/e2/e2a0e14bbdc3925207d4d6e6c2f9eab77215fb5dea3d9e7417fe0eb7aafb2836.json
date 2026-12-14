@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The prompt asks about an article from CNBC, but no evidence block from CNBC is provided in the context.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3566, "out": 46, "usd": 0.0011848, "latency_s": 1.133, "model": "gemini-3.5-flash-lite"}}

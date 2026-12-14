@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The evidence provided does not contain articles from BBC News or CNN discussing Volodymyr Zelenskyy's diplomatic efforts or domestic policies.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 2944, "out": 49, "usd": 0.0010057, "latency_s": 1.295, "model": "gemini-3.5-flash-lite"}}

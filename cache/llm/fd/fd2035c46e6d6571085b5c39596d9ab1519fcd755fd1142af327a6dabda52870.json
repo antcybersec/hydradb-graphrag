@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The question asks about a 'Business Line' article, but there are no evidence blocks from the 'Business Line' publisher in the provided text.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3268, "out": 54, "usd": 0.0011154, "latency_s": 0.894, "model": "gemini-3.5-flash-lite"}}

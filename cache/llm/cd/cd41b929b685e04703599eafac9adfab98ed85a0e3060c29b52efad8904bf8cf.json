@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The question names a publisher (TalkSport) from which no evidence block is provided.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3295, "out": 42, "usd": 0.0010935, "latency_s": 0.739, "model": "gemini-3.5-flash-lite"}}

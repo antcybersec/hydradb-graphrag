@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"Insufficient information is available regarding a TechCrunch article from November 30, 2023, as all provided evidence is from October 19, 2023.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3506, "out": 63, "usd": 0.0012093, "latency_s": 0.879, "model": "gemini-3.5-flash-lite"}}

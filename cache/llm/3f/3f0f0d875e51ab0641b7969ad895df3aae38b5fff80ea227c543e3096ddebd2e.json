@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence does not contain any information about a person named John Mueller or his university education.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3454, "out": 44, "usd": 0.0009295, "latency_s": 1.743, "model": "gemini-3.1-flash-lite"}}

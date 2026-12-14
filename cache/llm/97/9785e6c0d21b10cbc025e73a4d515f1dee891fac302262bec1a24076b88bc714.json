@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence does not contain any Bloomberg or Reuters articles discussing Azure's AI capabilities or data center expansions.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3313, "out": 48, "usd": 0.0011139000000000001, "latency_s": 0.896, "model": "gemini-3.5-flash-lite"}}

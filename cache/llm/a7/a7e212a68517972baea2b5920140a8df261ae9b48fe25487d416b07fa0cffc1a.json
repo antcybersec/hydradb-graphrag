@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The HNI article explicitly advises investors to consider the past track record and management team before making decisions, so it does not suggest ignoring them.\",\n  \"answer\": \"No\",\n  \"citations\": [\n    \"a0252:c08\"\n  ]\n}", "usage": {"in": 3300, "out": 68, "usd": 0.00116, "latency_s": 0.904, "model": "gemini-3.5-flash-lite"}}

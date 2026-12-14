@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"Insufficient information. The provided evidence does not contain a report from The Age published on October 22, 2023.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3162, "out": 52, "usd": 0.0008684999999999999, "latency_s": 1.389, "model": "gemini-3.1-flash-lite"}}

@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The evidence does not mention any layoffs at Starz in the TechCrunch articles, making the statement false.\",\n  \"answer\": \"No\",\n  \"citations\": [\n    \"a0049:c16\",\n    \"a0049:c09\"\n  ]\n}", "usage": {"in": 3032, "out": 74, "usd": 0.0010946, "latency_s": 0.849, "model": "gemini-3.5-flash-lite"}}

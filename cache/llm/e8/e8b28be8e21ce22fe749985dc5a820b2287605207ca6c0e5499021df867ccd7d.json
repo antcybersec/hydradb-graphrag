@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided articles do not contain information about a CEO who introduced groundbreaking AI technology and testified before a U.S. Senate committee on data privacy.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3242, "out": 54, "usd": 0.0008915, "latency_s": 2.805, "model": "gemini-3.1-flash-lite"}}

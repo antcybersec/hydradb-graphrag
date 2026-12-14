@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence does not contain any information regarding a field goal attempt by Jayden Fielding in any Sporting News article.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 4143, "out": 48, "usd": 0.00110775, "latency_s": 0.976, "model": "gemini-3.1-flash-lite"}}

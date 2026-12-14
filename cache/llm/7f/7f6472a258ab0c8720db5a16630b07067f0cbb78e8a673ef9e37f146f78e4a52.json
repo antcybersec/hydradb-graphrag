@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"Nothing in the provided evidence discusses Microsoft Project or features identified by a single letter in relation to it.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3624, "out": 45, "usd": 0.0011997, "latency_s": 1.138, "model": "gemini-3.5-flash-lite"}}

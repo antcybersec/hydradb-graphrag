@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence does not mention a CNBC article about Mastercard or a Bloomberg report on Mastercard's strategic partnerships.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3448, "out": 48, "usd": 0.0011543999999999999, "latency_s": 0.959, "model": "gemini-3.5-flash-lite"}}

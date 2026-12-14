@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"Insufficient information.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3258, "out": 28, "usd": 0.0008565000000000001, "latency_s": 1.099, "model": "gemini-3.1-flash-lite"}}

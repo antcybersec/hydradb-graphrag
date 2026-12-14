@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence contains no mentions of a Forbes article, pricing updates, or models from the Garmin Forerunner series.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3604, "out": 48, "usd": 0.0012012000000000001, "latency_s": 1.101, "model": "gemini-3.5-flash-lite"}}

@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence does not mention Anthony Melone, any company he joined as a CTO, or any report by the Wall Street Journal about him becoming a CEO.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3315, "out": 57, "usd": 0.001137, "latency_s": 0.87, "model": "gemini-3.5-flash-lite"}}

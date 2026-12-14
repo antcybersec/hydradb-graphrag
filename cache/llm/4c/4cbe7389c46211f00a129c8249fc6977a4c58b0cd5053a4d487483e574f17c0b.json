@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence blocks do not contain any information about Sajith Pai, The Economic Times, or YourStory.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3121, "out": 48, "usd": 0.0010563, "latency_s": 0.835, "model": "gemini-3.5-flash-lite"}}

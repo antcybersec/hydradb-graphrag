@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence does not contain reports from The Age about the Sydney Swans' AFLW standings from October 20, 2023, or November 3, 2023.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3681, "out": 66, "usd": 0.0012693, "latency_s": 0.874, "model": "gemini-3.5-flash-lite"}}

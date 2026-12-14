@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"Articles in both Fortune and TechCrunch discuss Sam Altman's role with ChatGPT and his departure from OpenAI.\",\n  \"answer\": \"Sam Altman\",\n  \"citations\": [\n    \"a0332:c05\",\n    \"a0054:c00\"\n  ]\n}", "usage": {"in": 3544, "out": 75, "usd": 0.0012507, "latency_s": 0.891, "model": "gemini-3.5-flash-lite"}}
