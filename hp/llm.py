@@ -21,9 +21,9 @@ from pydantic import BaseModel
 ROOT = Path(__file__).resolve().parent.parent
 load_dotenv(ROOT / ".env")
 
-MODEL = os.environ.get("GEN_MODEL", "gemini-3.1-flash-lite")
-IN_USD = float(os.environ.get("INPUT_USD_PER_MTOK", "0.25"))
-OUT_USD = float(os.environ.get("OUTPUT_USD_PER_MTOK", "1.50"))
+MODEL = os.environ.get("GEN_MODEL", "gemini-3.5-flash-lite")
+IN_USD = float(os.environ.get("INPUT_USD_PER_MTOK", "0.30"))
+OUT_USD = float(os.environ.get("OUTPUT_USD_PER_MTOK", "2.50"))
 MIN_INTERVAL = float(os.environ.get("LLM_MIN_INTERVAL_SEC", "4.2"))  # free tier: stay under 15 requests/min
 CACHE = ROOT / "cache" / "llm"
 CACHE.mkdir(parents=True, exist_ok=True)
@@ -38,6 +38,8 @@ def _get_client():
     global _client
     if _client is None:
         from google import genai
+        if not os.environ.get("GOOGLE_API_KEY"):
+            raise RuntimeError(f"cache miss for {MODEL} and no GOOGLE_API_KEY: this prompt was never asked before")
         _client = genai.Client(api_key=os.environ["GOOGLE_API_KEY"])
     return _client
 

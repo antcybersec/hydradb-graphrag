@@ -7,6 +7,9 @@ case "${1:-status}" in
   up)
     mkdir -p .hydradb/store
     [ -f .hydradb/auth-token ] || { openssl rand -hex 24 > .hydradb/auth-token; chmod 600 .hydradb/auth-token; }
+    # a container left by another checkout would serve that checkout's graph: replace it
+    SRC=$(docker inspect -f '{{range .Mounts}}{{if eq .Destination "/data"}}{{.Source}}{{end}}{{end}}' hydradb 2>/dev/null || true)
+    if [ -n "$SRC" ] && [ "$SRC" != "$PWD/.hydradb/store" ]; then docker rm -f hydradb >/dev/null; fi
     docker inspect hydradb >/dev/null 2>&1 && docker start hydradb >/dev/null || docker run -d --name hydradb \
       -p 127.0.0.1:7687:7687 -p 127.0.0.1:8443:8443 -p 127.0.0.1:9090:9090 \
       -v "$PWD/.hydradb/store:/data" -v "$PWD/.hydradb/auth-token:/run/secrets/auth-token:ro" \

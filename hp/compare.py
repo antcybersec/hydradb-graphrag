@@ -15,6 +15,7 @@ import statistics
 from pathlib import Path
 
 from .corpus import TYPES, type_weights
+from .llm import IN_USD, OUT_USD
 
 ROOT = Path(__file__).resolve().parent.parent
 RESULTS = ROOT / os.environ.get("RESULTS_DIR", "results")  # a second model writes elsewhere
@@ -62,20 +63,44 @@ def table(sample: str, results: Path | None = None) -> str:
             + f" | {pct(statistics.mean(r['official'] for r in recs))}"
             + f" | {pct(statistics.mean(r['evidence_recall'] for r in recs if r['evidence_recall'] is not None))}"
             + f" | {statistics.mean(r['tokens_in'] + r['tokens_out'] for r in recs):,.0f}"
-            + f" | ${statistics.mean(r['usd'] for r in recs):.5f} | {statistics.median(lat):.2f}s"
+            + f" | ${statistics.mean(usd(r) for r in recs):.5f} | {statistics.median(lat):.2f}s"
             + f" | {statistics.mean(r['graph_ms'] for r in recs):.0f} |")
     if partial:
         lines += ["", f"Not every system finished: rows are restricted to the {len(common)} questions all of them answered."]
     lines += ["", "Latency is model time plus graph time as recorded when the call was made (cached reruns "
-              "replay the recorded figures). Cost at the rates in `.env`. Official metric = MultiHop-RAG's "
+              f"replay the recorded figures). Cost = tokens x ${IN_USD:.2f} in / ${OUT_USD:.2f} out per million (`.env`), "
+              "recomputed from the token counts, so every row and model is priced alike. Official metric = MultiHop-RAG's "
               "`has_intersection` (any shared word), shown for comparability with published numbers."]
     floor = {t: 0 for t in TYPES}
     any_recs = next(iter(rows.values()), [])
     if any_recs:
         yes = statistics.mean(r["gold"].strip().lower() == "yes" for r in any_recs)
         lines += ["", f"Majority-class floor on this sample: answering \"Yes\" to everything scores {pct(yes)} strict."]
+    lines += recall_from_answers(rows)
     lines += spread(rows, results, sample)
     return "\n".join(lines)
+
+
+def usd(r: dict) -> float:
+    return (r["tokens_in"] * IN_USD + r["tokens_out"] * OUT_USD) / 1e6
+
+
+def recall_from_answers(rows: dict) -> list[str]:
+    """Evidence recall by type, read from the answer files themselves: no second retrieval pass."""
+    out = ["", "Evidence recall on this sample, from the answer files (no LLM involved in the measure):", "",
+           "| system | recall | all gold articles found | " + " | ".join(f"all found: {SHORT[t]}" for t in TYPES[:3])
+           + " | null refused in code |", "|---|---|---|---|---|---|---|"]
+    for s in SYSTEMS:
+        recs = rows.get(s)
+        if not recs:
+            continue
+        ev = [r for r in recs if r["evidence_recall"] is not None]
+        full = lambda v: pct(statistics.mean(r["evidence_recall"] == 1.0 for r in v)) if v else "–"
+        nulls = [r for r in recs if r["question_type"] == "null_query"]
+        out.append(f"| {s} | {pct(statistics.mean(r['evidence_recall'] for r in ev))} | {full(ev)} | "
+                   + " | ".join(full([r for r in ev if r["question_type"] == t]) for t in TYPES[:3])
+                   + f" | {pct(statistics.mean(r['llm_calls'] == 0 for r in nulls)) if nulls else '–'} |")
+    return out
 
 
 def _popw(recs: list[dict], w: dict) -> float:
@@ -137,8 +162,7 @@ def main() -> None:
         for extra in sorted(d for d in RESULTS.iterdir() if d.is_dir() and d.name != "runs"):
             if any((extra / f"{s}_{args.sample}.jsonl").exists() for s in SYSTEMS):
                 md += f"\n\n#### Same frozen code, second model\n\n" + table(args.sample, extra)
-    for name, title in (("full", "all 2,556 questions"), (args.sample, f"the {args.sample} sample")):
-        md += recall_table(name, title)
+    md += recall_table("full", "all 2,556 questions")
     out = RESULTS / f"report_{args.sample}.md"
     out.write_text(md + "\n")
     if args.sample in ("eval", "full") and RESULTS == ROOT / "results":  # the README's numbers are written here, never typed

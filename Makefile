@@ -53,6 +53,9 @@ answers: data index graph db-up
 	$(PY) -m hp.run --system rag --sample $(SAMPLE)
 	$(PY) -m hp.run --system graphrag --sample $(SAMPLE)
 	$(PY) -m hp.run --system agent --sample $(SAMPLE)
+	# second model, same frozen code; 299 = the questions both systems answered before its free quota ran out
+	GEN_MODEL=gemini-3.1-flash-lite RESULTS_DIR=results/gemini-3.1-flash-lite $(PY) -m hp.run --system agent --sample $(SAMPLE) --limit 299
+	GEN_MODEL=gemini-3.1-flash-lite RESULTS_DIR=results/gemini-3.1-flash-lite $(PY) -m hp.run --system rag --sample $(SAMPLE) --limit 299
 
 recall: index graph db-up
 	$(PY) -m hp.recall --sample full --systems rag,agent  # graphrag: ~15 s/question, scored on the eval sample instead
