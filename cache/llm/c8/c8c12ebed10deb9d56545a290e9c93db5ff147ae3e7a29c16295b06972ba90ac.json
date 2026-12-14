@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The evidence does not contain any article from 'The Age', making it impossible to evaluate claims attributed to that publication.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3958, "out": 48, "usd": 0.0013074, "latency_s": 1.467, "model": "gemini-3.5-flash-lite"}}

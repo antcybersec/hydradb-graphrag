@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The evidence provided does not contain an Insidesport article. Therefore, it is impossible to determine if such an article mentions Manchester United's 11th match.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3292, "out": 59, "usd": 0.0011351, "latency_s": 1.618, "model": "gemini-3.1-flash-lite"}}

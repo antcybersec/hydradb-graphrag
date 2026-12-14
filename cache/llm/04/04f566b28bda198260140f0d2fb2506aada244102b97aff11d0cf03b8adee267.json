@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The evidence does not contain multiple reports published at the specific times mentioned regarding Jada Pinkett Smith's statements about her children.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 4035, "out": 51, "usd": 0.001338, "latency_s": 1.231, "model": "gemini-3.5-flash-lite"}}

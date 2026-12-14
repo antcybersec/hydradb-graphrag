@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided text and graph facts do not contain evidence from The Economic Times or YourStory about Blume Ventures, leading to insufficient information.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3890, "out": 51, "usd": 0.0012945, "latency_s": 1.248, "model": "gemini-3.5-flash-lite"}}

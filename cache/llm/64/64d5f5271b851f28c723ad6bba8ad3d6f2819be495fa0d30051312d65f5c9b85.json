@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence does not contain information about a cryptocurrency exchange founder under 30 accused of fraud or building a company on falsehoods.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3227, "out": 52, "usd": 0.0010980999999999999, "latency_s": 2.403, "model": "gemini-3.1-flash-lite"}}

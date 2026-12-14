@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence does not contain any information about a BBC article, a Forbes article, or Indrani Roy's philanthropic and investment efforts.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3110, "out": 53, "usd": 0.0010655, "latency_s": 0.946, "model": "gemini-3.5-flash-lite"}}

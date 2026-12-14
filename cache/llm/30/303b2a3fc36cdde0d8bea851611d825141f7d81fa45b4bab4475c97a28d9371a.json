@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The evidence provided does not contain any articles from Business Today or Fortune. Therefore, it is impossible to compare reports from these specific publishers.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 2872, "out": 52, "usd": 0.0009916, "latency_s": 2.226, "model": "gemini-3.1-flash-lite"}}

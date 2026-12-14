@@ -46,31 +46,34 @@ is a liability; "insufficient information, here is the empty lookup" is an audit
 ## The numbers that make the commercial argument
 
 Same text, same model (`gemini-3.5-flash-lite`), same composer prompt for every system. 300 stratified questions,
-weighted back to the full 2,556 mix. Source: `results/report_eval.md`. **Vector RAG is 226/300 until the free
-quota resets; the SelfGraph-retrieve baseline's answers are pending. Both are replaced by the generated table.**
+weighted back to the full 2,556 mix. Source: `results/report_eval.md`.
 
 | | graph agent | vector RAG | SelfGraph `retrieve()` |
 |---|---|---|---|
-| strict accuracy, population-weighted | **73.5%** | 57.4% (partial) | pending |
-| comparison ("did both sources report it?") | **58.7%** | 33.9% | pending |
-| temporal ("did the story change?") | **61.3%** | 29.1% | pending |
-| inference ("who is this about?") | 88.0% | 86.4% | pending |
-| evidence recall, eval sample (no LLM) | **80.2%** | 62.3% | 50.3% |
-| all gold articles found, eval sample | **57.3%** | 32.0% | 20.4% |
-| tokens / question | 3,039 | 3,473 | — |
-| $ / question | $0.00109 | $0.00123 | — |
-| graph time / question | 7 ms | — | 15,400 ms |
+| strict accuracy, population-weighted | **73.5%** | 59.9% | 60.4% |
+| agent's lead, 95% paired bootstrap interval | — | +13.6 (+8.1 to +19.2) | +13.1 (+6.7 to +19.4) |
+| comparison ("did both sources report it?") | **58.7%** | 38.7% | 45.3% |
+| temporal ("did the story change?") | **61.3%** | 34.7% | 36.0% |
+| inference ("who is this about?") | 88.0% | 85.3% | 80.0% |
+| evidence recall (no LLM) | **80.2%** | 62.3% | 50.3% |
+| all gold articles found | **57.3%** | 32.0% | 20.4% |
+| tokens / question | **3,039** | 3,465 | 4,054 |
+| $ / question | **$0.00109** | $0.00123 | $0.00143 |
+| graph time / question | 24 ms | — | 16,146 ms |
+
+The same frozen code on a second model (`gemini-3.1-flash-lite`, 299 questions both systems answered): agent 70.2% vs
+vector RAG 61.6%, lead +8.6 (+3.8 to +13.5).
 
 What this means for the buyer:
 
-- **The gain is where the analyst's judgement is.** Comparison and temporal questions roughly double. Single-subject
-  lookups ("who is this about") are a tie — vector search is fine when the question names its subject.
-- **The graph is not the cost.** 7 ms of graph time against ~1 s of model time. The agent is also *cheaper* than RAG
+- **The gain is where the analyst's judgement is.** Comparison and temporal questions gain 20–27 points. Single-subject
+  lookups ("who is this about") are close to a tie — vector search is fine when the question names its subject.
+- **The graph is not the cost.** 24 ms of graph time per answered question (7 ms for selection alone) against ~1 s of model time. The agent is also *cheaper* than RAG
   because it sends fewer, better-chosen tokens.
 - **A refusal costs nothing.** 57% of unanswerable questions across all 2,556 (65% on the eval sample) are refused in
   code before any model call, from an empty publisher lookup. False refusals on answerable questions: 5 of 2,255.
 - **A graph alone is not enough.** SelfGraph's generic `retrieve()` over the same graph finds *less* of the evidence
-  than plain vector search (50.3% vs 62.3%). (Its 15 s/question is a SelfGraph 0.3.0 entity scan, already fixed upstream; the recall gap is not.) The win comes from planning the lookup in code, then
+  than plain vector search (50.3% vs 62.3%). (Its ~16 s/question is a SelfGraph 0.3.0 entity scan, already fixed upstream; the recall gap is not.) The win comes from planning the lookup in code, then
   using the graph for exactly the relations the question names.
 
 ## Pricing — an honest answer

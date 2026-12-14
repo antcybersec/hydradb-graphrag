@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence does not contain any articles from BBC News or Reuters regarding the Cabora Bassa Basin or any associated energy companies.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3107, "out": 52, "usd": 0.0010620999999999998, "latency_s": 1.048, "model": "gemini-3.5-flash-lite"}}

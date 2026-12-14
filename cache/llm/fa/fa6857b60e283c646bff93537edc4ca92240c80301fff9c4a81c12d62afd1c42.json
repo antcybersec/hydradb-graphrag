@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence does not contain a report from TechCrunch published on December 15, 2023, discussing a class action antitrust suit against Google.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3936, "out": 58, "usd": 0.0013257999999999998, "latency_s": 1.399, "model": "gemini-3.5-flash-lite"}}

@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The evidence shows that Brock Purdy threw four touchdowns against the Cowboys in a standout performance for the 49ers.\",\n  \"answer\": \"Brock Purdy\",\n  \"citations\": [\n    \"sv:3a2ee022a3c237f72628f418:chunk:0\"\n  ]\n}", "usage": {"in": 4191, "out": 86, "usd": 0.0014723, "latency_s": 1.21, "model": "gemini-3.5-flash-lite"}}

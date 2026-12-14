@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The question names an article from 'The Age', but no evidence blocks are provided from that publisher. Therefore, the information is insufficient.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3897, "out": 52, "usd": 0.0012990999999999999, "latency_s": 1.31, "model": "gemini-3.5-flash-lite"}}

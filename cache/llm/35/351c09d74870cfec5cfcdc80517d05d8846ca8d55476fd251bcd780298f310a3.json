@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence does not contain information about Georgia Wareham, ESPN, or BBC Sports. Therefore, we must output 'Insufficient information.'\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3906, "out": 53, "usd": 0.0013043, "latency_s": 1.149, "model": "gemini-3.5-flash-lite"}}

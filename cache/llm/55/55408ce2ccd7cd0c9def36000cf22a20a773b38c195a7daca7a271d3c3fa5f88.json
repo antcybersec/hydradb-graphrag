@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The question names The Age, but no evidence blocks are provided from that publisher. Therefore, the information required to evaluate consistency is missing.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3905, "out": 52, "usd": 0.0013015, "latency_s": 1.521, "model": "gemini-3.5-flash-lite"}}

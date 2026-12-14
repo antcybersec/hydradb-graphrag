@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence does not contain any information about James Warburton or his role as a CEO. Therefore, the information requested is not available.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3530, "out": 52, "usd": 0.001189, "latency_s": 2.518, "model": "gemini-3.1-flash-lite"}}

@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence does not contain any information regarding Zimbabwe, its finance minister, or partnerships to boost crop production in that country.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3173, "out": 50, "usd": 0.0010769, "latency_s": 3.103, "model": "gemini-3.1-flash-lite"}}

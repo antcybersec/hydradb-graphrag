@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The CEO of Meta is Mark Zuckerberg, whose first name starts with 'M'. Meta is heavily investing in Artificial Intelligence, which also starts with 'M'.\",\n  \"answer\": \"M\",\n  \"citations\": [\n    \"a0054:c04\"\n  ]\n}", "usage": {"in": 3740, "out": 72, "usd": 0.001302, "latency_s": 1.224, "model": "gemini-3.1-flash-lite"}}

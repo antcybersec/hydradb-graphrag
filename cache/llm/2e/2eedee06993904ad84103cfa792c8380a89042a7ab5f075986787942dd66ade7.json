@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided text excerpts do not contain articles from Bloomberg or CNET discussing the MacBook Pro's release date and features.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 4126, "out": 49, "usd": 0.0013603, "latency_s": 1.278, "model": "gemini-3.5-flash-lite"}}

@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence discusses betting options, sportsbooks, and apps, but contains no information regarding sportsbook refund policies for bets.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3860, "out": 49, "usd": 0.0012805, "latency_s": 1.128, "model": "gemini-3.5-flash-lite"}}

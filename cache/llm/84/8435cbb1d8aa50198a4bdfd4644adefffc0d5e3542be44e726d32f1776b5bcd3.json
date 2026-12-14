@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The question asks about a report from Business Today on October 7, 2023, but no evidence block matches that publisher and date.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 2671, "out": 55, "usd": 0.0009387999999999999, "latency_s": 0.948, "model": "gemini-3.5-flash-lite"}}

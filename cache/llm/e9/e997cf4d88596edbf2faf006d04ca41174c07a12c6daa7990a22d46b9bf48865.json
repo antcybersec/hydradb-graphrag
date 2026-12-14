@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"There is no information in the evidence concerning Zhemu Soda, environmental initiatives, or any political career or committees.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3949, "out": 48, "usd": 0.0013047000000000002, "latency_s": 1.271, "model": "gemini-3.5-flash-lite"}}

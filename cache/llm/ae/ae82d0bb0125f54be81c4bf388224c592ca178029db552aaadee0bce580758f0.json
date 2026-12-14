@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence does not mention Andrew Beaton, the Wall Street Journal, or any analysis by Beaton regarding an NFL team's off-season strategic decisions.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3429, "out": 58, "usd": 0.0011737, "latency_s": 1.264, "model": "gemini-3.5-flash-lite"}}

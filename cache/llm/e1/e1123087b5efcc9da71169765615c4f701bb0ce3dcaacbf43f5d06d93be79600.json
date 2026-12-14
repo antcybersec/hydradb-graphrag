@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The question names Cnbc | World Business News Leader, but there are no evidence blocks from that publisher. Therefore, the information is insufficient.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3996, "out": 54, "usd": 0.0013337999999999998, "latency_s": 1.072, "model": "gemini-3.5-flash-lite"}}

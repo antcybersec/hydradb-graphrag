@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence does not mention any Channel NewsAsia report or Singaporean government minister addressing fiscal growth and sustainability measures.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3744, "out": 48, "usd": 0.0012432, "latency_s": 0.961, "model": "gemini-3.5-flash-lite"}}

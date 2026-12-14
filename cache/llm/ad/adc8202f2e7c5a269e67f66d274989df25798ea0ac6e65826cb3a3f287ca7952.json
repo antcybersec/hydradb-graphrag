@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence does not contain any information regarding Cerevel Therapeutics or its CEO.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3676, "out": 41, "usd": 0.0012052999999999999, "latency_s": 1.131, "model": "gemini-3.1-flash-lite"}}

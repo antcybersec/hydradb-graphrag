@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence contains no information about SMU's quarterback position to compare against Marshall's.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 4095, "out": 45, "usd": 0.001341, "latency_s": 1.274, "model": "gemini-3.5-flash-lite"}}

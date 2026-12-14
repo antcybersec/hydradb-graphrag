@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"Insufficient information is available in the evidence to link a specific company to the described capabilities and accusations.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 4471, "out": 44, "usd": 0.0014513, "latency_s": 0.973, "model": "gemini-3.5-flash-lite"}}

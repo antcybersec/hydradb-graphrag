@@ -31,15 +31,24 @@ def pct(x: float) -> str:
     return f"{100 * x:.1f}%"
 
 
-def table(sample: str) -> str:
+def table(sample: str, results: Path | None = None) -> str:
+    results = results or RESULTS
     w = type_weights()
     lines = [f"### MultiHop-RAG, `{sample}` sample — strict accuracy (normalized exact match)", "",
              "| system | n | " + " | ".join(SHORT[t] for t in TYPES) + " | mean | **pop-weighted** | official metric "
              "| evidence recall | tokens/q | $/q | latency p50 | graph ms/q |",
              "|---|---|" + "---|" * len(TYPES) + "---|---|---|---|---|---|---|---|"]
     rows = {}
+    loaded = {s: load(results / f"{s}_{sample}.jsonl") for s in SYSTEMS}
+    loaded = {s: v for s, v in loaded.items() if v}
+    common = set.intersection(*({r["qid"] for r in v} for v in loaded.values())) if loaded else set()
+    partial = any(len(v) != len(common) for v in loaded.values())
+    if partial:  # a run cut short is compared only on the questions every system answered
+        loaded = {s: [r for r in v if r["qid"] in common] for s, v in loaded.items()}
+    if results != ROOT / "results":
+        lines[0] += f" — `{results.relative_to(ROOT)}`"
     for s in SYSTEMS:
-        recs = load(RESULTS / f"{s}_{sample}.jsonl")
+        recs = loaded.get(s)
         if not recs:
             continue
         rows[s] = recs
@@ -55,6 +64,8 @@ def table(sample: str) -> str:
             + f" | {statistics.mean(r['tokens_in'] + r['tokens_out'] for r in recs):,.0f}"
             + f" | ${statistics.mean(r['usd'] for r in recs):.5f} | {statistics.median(lat):.2f}s"
             + f" | {statistics.mean(r['graph_ms'] for r in recs):.0f} |")
+    if partial:
+        lines += ["", f"Not every system finished: rows are restricted to the {len(common)} questions all of them answered."]
     lines += ["", "Latency is model time plus graph time as recorded when the call was made (cached reruns "
               "replay the recorded figures). Cost at the rates in `.env`. Official metric = MultiHop-RAG's "
               "`has_intersection` (any shared word), shown for comparability with published numbers."]
@@ -63,7 +74,42 @@ def table(sample: str) -> str:
     if any_recs:
         yes = statistics.mean(r["gold"].strip().lower() == "yes" for r in any_recs)
         lines += ["", f"Majority-class floor on this sample: answering \"Yes\" to everything scores {pct(yes)} strict."]
+    lines += spread(rows, results, sample)
     return "\n".join(lines)
+
+
+def _popw(recs: list[dict], w: dict) -> float:
+    by = {t: [r["strict"] for r in recs if r["question_type"] == t] for t in TYPES}
+    have = [t for t in TYPES if by[t]]
+    return sum(statistics.mean(by[t]) * w[t] for t in have) / sum(w[t] for t in have)
+
+
+def spread(rows: dict, results: Path, sample: str, reps: int = 2000) -> list[str]:
+    """Ranges, not just points: a paired bootstrap of the agent's lead, and live re-asks of the same prompts."""
+    import random
+    out, w = [], type_weights()
+    if "agent" in rows:
+        rng = random.Random(0)
+        base = {s: {r["qid"]: r for r in v} for s, v in rows.items()}
+        qids = {t: sorted(q for q, r in base["agent"].items() if r["question_type"] == t) for t in TYPES}
+        for other in (s for s in SYSTEMS if s in rows and s != "agent"):
+            diffs = []
+            for _ in range(reps):  # resample questions within each type, the way the sample was drawn
+                pick = [q for t in TYPES for q in rng.choices(qids[t], k=len(qids[t])) if qids[t]]
+                diffs.append(_popw([base["agent"][q] for q in pick], w) - _popw([base[other][q] for q in pick], w))
+            diffs.sort()
+            point = _popw(rows["agent"], w) - _popw(rows[other], w)
+            lo, hi = diffs[int(0.025 * reps)], diffs[int(0.975 * reps) - 1]
+            out.append(f"Agent minus {other}, pop-weighted strict: **{100 * point:+.1f} points**, 95% paired bootstrap "
+                       f"interval {100 * lo:+.1f} to {100 * hi:+.1f} ({reps:,} resamples within each type).")
+    for s in SYSTEMS:
+        f = ROOT / "results" / f"repro_{s}_{sample}.json"
+        if results == ROOT / "results" and f.exists():
+            d = json.loads(f.read_text())
+            same = d.get("MATCH", 0) + d.get("CLOSE", 0)
+            out.append(f"Live re-ask of {d['n']} {s} prompts (cache bypassed): {same} gave the same answer, "
+                       f"{d.get('DIFFERENT', 0)} a different one, {d['correctness_flips']} flipped between right and wrong.")
+    return ["", *[f"- {x}" for x in out]] if out else []
 
 
 def recall_table(sample: str, title: str) -> str:
@@ -87,6 +133,10 @@ def main() -> None:
     ap.add_argument("--sample", default="eval")
     args = ap.parse_args()
     md = table(args.sample)
+    if RESULTS == ROOT / "results":  # the same frozen code on other models, each in its own folder
+        for extra in sorted(d for d in RESULTS.iterdir() if d.is_dir() and d.name != "runs"):
+            if any((extra / f"{s}_{args.sample}.jsonl").exists() for s in SYSTEMS):
+                md += f"\n\n#### Same frozen code, second model\n\n" + table(args.sample, extra)
     for name, title in (("full", "all 2,556 questions"), (args.sample, f"the {args.sample} sample")):
         md += recall_table(name, title)
     out = RESULTS / f"report_{args.sample}.md"

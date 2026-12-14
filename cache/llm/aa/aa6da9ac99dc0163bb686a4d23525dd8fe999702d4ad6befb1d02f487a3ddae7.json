@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence does not contain any articles from ABC News or Reuters discussing James Warburton, so there is insufficient information.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3797, "out": 48, "usd": 0.0012591, "latency_s": 1.257, "model": "gemini-3.5-flash-lite"}}

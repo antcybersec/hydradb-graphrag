@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence does not contain a TechCrunch article discussing Sam Bankman-Fried's motivations, making the claim unverifiable.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3957, "out": 51, "usd": 0.0013146, "latency_s": 1.184, "model": "gemini-3.5-flash-lite"}}

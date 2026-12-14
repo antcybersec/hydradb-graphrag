@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided text does not contain articles from Coinmarketcap or information about cryptocurrency markets and regulatory frameworks.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 4092, "out": 45, "usd": 0.0013400999999999999, "latency_s": 2.495, "model": "gemini-3.5-flash-lite"}}

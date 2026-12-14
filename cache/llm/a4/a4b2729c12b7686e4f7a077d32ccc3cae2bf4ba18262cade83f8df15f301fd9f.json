@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The Polygon article from September 28, 2023, is not provided in the evidence. Therefore, I cannot compare it to the FOX News article.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3369, "out": 59, "usd": 0.0011582, "latency_s": 1.276, "model": "gemini-3.1-flash-lite"}}

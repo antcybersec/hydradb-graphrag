@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence does not contain any information about a Border Patrol chief or policies related to border arrests.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3392, "out": 45, "usd": 0.0011301, "latency_s": 1.172, "model": "gemini-3.1-flash-lite"}}

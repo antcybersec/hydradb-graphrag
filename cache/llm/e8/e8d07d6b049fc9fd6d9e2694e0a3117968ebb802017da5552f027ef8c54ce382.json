@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence does not contain any information about Anthony Melone or his career history.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3315, "out": 42, "usd": 0.0010995, "latency_s": 1.315, "model": "gemini-3.1-flash-lite"}}

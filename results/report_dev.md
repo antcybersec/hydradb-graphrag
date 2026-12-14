@@ -9,10 +9,20 @@ Latency is model time plus graph time as recorded when the call was made (cached
 
 Majority-class floor on this sample: answering "Yes" to everything scores 32.5% strict.
 
+- Agent minus rag, pop-weighted strict: **+19.1 points**, 95% paired bootstrap interval +8.6 to +29.6 (2,000 resamples within each type).
+
 ### Evidence recall, all 2,556 questions (no LLM)
 
-| system | recall | all gold articles found | comparison | inference | temporal | null refused in code | graph ms/q |
-|---|---|---|---|---|---|---|---|
-| rag | 62.1% | 29.7% | 40.1% | 13.5% | 37.0% | 0.0% | 0 |
-| agent | 80.9% | 57.5% | 75.9% | 32.4% | 65.5% | 56.8% | 8 |
+| system | n | recall | all gold articles found | all found: comparison | all found: inference | all found: temporal | null refused in code | graph ms/q |
+|---|---|---|---|---|---|---|---|---|
+| rag | 2556 | 62.1% | 29.7% | 40.1% | 13.5% | 37.0% | 0.0% | 0 |
+| agent | 2556 | 81.0% | 57.2% | 75.9% | 32.4% | 64.7% | 56.8% | 8 |
+
+
+### Evidence recall, the dev sample (no LLM)
+
+| system | n | recall | all gold articles found | all found: comparison | all found: inference | all found: temporal | null refused in code | graph ms/q |
+|---|---|---|---|---|---|---|---|---|
+| rag | 80 | 60.3% | 28.3% | 40.0% | 15.0% | 30.0% | 0.0% | 0 |
+| agent | 80 | 82.2% | 58.3% | 85.0% | 40.0% | 50.0% | 55.0% | 7 |
 

@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence does not mention invasive carp or Great Lakes economics, as no articles from The Guardian or The Wall Street Journal on this subject are included.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3881, "out": 55, "usd": 0.0013018, "latency_s": 1.179, "model": "gemini-3.5-flash-lite"}}

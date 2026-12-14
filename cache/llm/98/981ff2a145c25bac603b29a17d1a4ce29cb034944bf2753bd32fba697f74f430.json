@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The prompt asks about a 'TechCrunch' article, but no evidence from TechCrunch is provided in the context. Therefore, there is insufficient information.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3218, "out": 55, "usd": 0.0011029, "latency_s": 1.089, "model": "gemini-3.5-flash-lite"}}

@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence does not contain any articles from BBC News or Reuters regarding the Global Fund or malaria aid.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3896, "out": 46, "usd": 0.0012838, "latency_s": 1.01, "model": "gemini-3.5-flash-lite"}}

@@ -58,7 +58,6 @@ async def main() -> int:
     args = ap.parse_args()
     out_path = Path(args.out) if args.out else RESULTS / f"{args.system}_{args.sample}.jsonl"
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    out_path.parent.mkdir(parents=True, exist_ok=True)
     done = set()
     if out_path.exists():
         done = {json.loads(l)["qid"] for l in out_path.read_text().splitlines() if l.strip()}

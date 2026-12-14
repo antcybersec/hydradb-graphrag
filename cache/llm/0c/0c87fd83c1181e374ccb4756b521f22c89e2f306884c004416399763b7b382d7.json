@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence does not contain information about Rajat Taneja, Forbes, or The Wall Street Journal regarding an acquisition deal.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3897, "out": 51, "usd": 0.0012966, "latency_s": 0.842, "model": "gemini-3.5-flash-lite"}}

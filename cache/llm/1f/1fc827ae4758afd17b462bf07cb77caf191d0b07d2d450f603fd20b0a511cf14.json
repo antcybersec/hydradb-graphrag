@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence does not contain any articles from TechCrunch. Therefore, it is impossible to determine if TechCrunch maintained consistency in its reporting.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3598, "out": 53, "usd": 0.0012119, "latency_s": 1.784, "model": "gemini-3.1-flash-lite"}}

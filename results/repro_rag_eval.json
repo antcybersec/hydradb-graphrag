@@ -1,0 +1,370 @@
+{
+ "system": "rag",
+ "sample": "eval",
+ "n": 40,
+ "MATCH": 37,
+ "DIFFERENT": 3,
+ "correctness_flips": 1,
+ "rows": [
+  {
+   "qid": "q1242",
+   "kind": "MATCH",
+   "was": "Insufficient information.",
+   "now": "Insufficient information.",
+   "was_correct": false,
+   "now_correct": false,
+   "latency_s": 1.431
+  },
+  {
+   "qid": "q0585",
+   "kind": "MATCH",
+   "was": "Insufficient information.",
+   "now": "Insufficient information.",
+   "was_correct": false,
+   "now_correct": false,
+   "latency_s": 1.178
+  },
+  {
+   "qid": "q1642",
+   "kind": "MATCH",
+   "was": "Sam Bankman-Fried",
+   "now": "Sam Bankman-Fried",
+   "was_correct": true,
+   "now_correct": true,
+   "latency_s": 1.467
+  },
+  {
+   "qid": "q0208",
+   "kind": "MATCH",
+   "was": "Insufficient information.",
+   "now": "Insufficient information.",
+   "was_correct": true,
+   "now_correct": true,
+   "latency_s": 1.44
+  },
+  {
+   "qid": "q0287",
+   "kind": "MATCH",
+   "was": "Insufficient information.",
+   "now": "Insufficient information.",
+   "was_correct": false,
+   "now_correct": false,
+   "latency_s": 1.279
+  },
+  {
+   "qid": "q2314",
+   "kind": "MATCH",
+   "was": "Sam Bankman-Fried",
+   "now": "Sam Bankman-Fried",
+   "was_correct": true,
+   "now_correct": true,
+   "latency_s": 1.686
+  },
+  {
+   "qid": "q0380",
+   "kind": "MATCH",
+   "was": "Insufficient information.",
+   "now": "Insufficient information.",
+   "was_correct": false,
+   "now_correct": false,
+   "latency_s": 1.342
+  },
+  {
+   "qid": "q1463",
+   "kind": "MATCH",
+   "was": "Insufficient information.",
+   "now": "Insufficient information.",
+   "was_correct": false,
+   "now_correct": false,
+   "latency_s": 1.03
+  },
+  {
+   "qid": "q2548",
+   "kind": "DIFFERENT",
+   "was": "Insufficient information.",
+   "now": "Caesars",
+   "was_correct": false,
+   "now_correct": false,
+   "latency_s": 1.463
+  },
+  {
+   "qid": "q0243",
+   "kind": "MATCH",
+   "was": "No",
+   "now": "No",
+   "was_correct": false,
+   "now_correct": false,
+   "latency_s": 1.25
+  },
+  {
+   "qid": "q2159",
+   "kind": "MATCH",
+   "was": "Insufficient information.",
+   "now": "Insufficient information.",
+   "was_correct": true,
+   "now_correct": true,
+   "latency_s": 1.602
+  },
+  {
+   "qid": "q0815",
+   "kind": "MATCH",
+   "was": "Yes",
+   "now": "Yes",
+   "was_correct": true,
+   "now_correct": true,
+   "latency_s": 1.135
+  },
+  {
+   "qid": "q0169",
+   "kind": "DIFFERENT",
+   "was": "Insufficient information.",
+   "now": "Yes",
+   "was_correct": false,
+   "now_correct": true,
+   "latency_s": 1.128
+  },
+  {
+   "qid": "q0332",
+   "kind": "MATCH",
+   "was": "Sam Bankman-Fried",
+   "now": "Sam Bankman-Fried",
+   "was_correct": true,
+   "now_correct": true,
+   "latency_s": 1.448
+  },
+  {
+   "qid": "q1809",
+   "kind": "MATCH",
+   "was": "Yes",
+   "now": "Yes",
+   "was_correct": true,
+   "now_correct": true,
+   "latency_s": 1.029
+  },
+  {
+   "qid": "q1738",
+   "kind": "MATCH",
+   "was": "Insufficient information.",
+   "now": "Insufficient information.",
+   "was_correct": true,
+   "now_correct": true,
+   "latency_s": 1.259
+  },
+  {
+   "qid": "q0270",
+   "kind": "MATCH",
+   "was": "Insufficient information.",
+   "now": "Insufficient information.",
+   "was_correct": true,
+   "now_correct": true,
+   "latency_s": 1.562
+  },
+  {
+   "qid": "q0904",
+   "kind": "MATCH",
+   "was": "Insufficient information.",
+   "now": "Insufficient information.",
+   "was_correct": false,
+   "now_correct": false,
+   "latency_s": 1.144
+  },
+  {
+   "qid": "q0350",
+   "kind": "MATCH",
+   "was": "Insufficient information.",
+   "now": "Insufficient information.",
+   "was_correct": true,
+   "now_correct": true,
+   "latency_s": 3.597
+  },
+  {
+   "qid": "q2406",
+   "kind": "MATCH",
+   "was": "Insufficient information.",
+   "now": "Insufficient information.",
+   "was_correct": true,
+   "now_correct": true,
+   "latency_s": 1.306
+  },
+  {
+   "qid": "q1752",
+   "kind": "MATCH",
+   "was": "Insufficient information.",
+   "now": "Insufficient information.",
+   "was_correct": true,
+   "now_correct": true,
+   "latency_s": 3.429
+  },
+  {
+   "qid": "q0244",
+   "kind": "MATCH",
+   "was": "Yes",
+   "now": "Yes",
+   "was_correct": false,
+   "now_correct": false,
+   "latency_s": 1.784
+  },
+  {
+   "qid": "q2441",
+   "kind": "MATCH",
+   "was": "Insufficient information.",
+   "now": "Insufficient information.",
+   "was_correct": false,
+   "now_correct": false,
+   "latency_s": 1.575
+  },
+  {
+   "qid": "q0481",
+   "kind": "MATCH",
+   "was": "Bettors",
+   "now": "Bettors",
+   "was_correct": true,
+   "now_correct": true,
+   "latency_s": 1.687
+  },
+  {
+   "qid": "q0833",
+   "kind": "MATCH",
+   "was": "Yes",
+   "now": "Yes",
+   "was_correct": true,
+   "now_correct": true,
+   "latency_s": 1.571
+  },
+  {
+   "qid": "q0245",
+   "kind": "MATCH",
+   "was": "Insufficient information.",
+   "now": "Insufficient information.",
+   "was_correct": false,
+   "now_correct": false,
+   "latency_s": 1.265
+  },
+  {
+   "qid": "q2513",
+   "kind": "MATCH",
+   "was": "Insufficient information.",
+   "now": "Insufficient information.",
+   "was_correct": false,
+   "now_correct": false,
+   "latency_s": 1.234
+  },
+  {
+   "qid": "q2555",
+   "kind": "MATCH",
+   "was": "Insufficient information.",
+   "now": "Insufficient information.",
+   "was_correct": false,
+   "now_correct": false,
+   "latency_s": 1.024
+  },
+  {
+   "qid": "q1647",
+   "kind": "MATCH",
+   "was": "Sam Bankman-Fried",
+   "now": "Sam Bankman-Fried",
+   "was_correct": true,
+   "now_correct": true,
+   "latency_s": 1.943
+  },
+  {
+   "qid": "q0213",
+   "kind": "MATCH",
+   "was": "Insufficient information.",
+   "now": "Insufficient information.",
+   "was_correct": true,
+   "now_correct": true,
+   "latency_s": 1.106
+  },
+  {
+   "qid": "q0826",
+   "kind": "MATCH",
+   "was": "Insufficient information.",
+   "now": "Insufficient information.",
+   "was_correct": true,
+   "now_correct": true,
+   "latency_s": 0.907
+  },
+  {
+   "qid": "q0205",
+   "kind": "MATCH",
+   "was": "Insufficient information.",
+   "now": "Insufficient information.",
+   "was_correct": true,
+   "now_correct": true,
+   "latency_s": 1.675
+  },
+  {
+   "qid": "q2431",
+   "kind": "MATCH",
+   "was": "consistent",
+   "now": "consistent",
+   "was_correct": true,
+   "now_correct": true,
+   "latency_s": 1.152
+  },
+  {
+   "qid": "q0502",
+   "kind": "MATCH",
+   "was": "Insufficient information.",
+   "now": "Insufficient information.",
+   "was_correct": true,
+   "now_correct": true,
+   "latency_s": 1.261
+  },
+  {
+   "qid": "q1104",
+   "kind": "DIFFERENT",
+   "was": "Insufficient information.",
+   "now": "Yes",
+   "was_correct": false,
+   "now_correct": false,
+   "latency_s": 1.049
+  },
+  {
+   "qid": "q0521",
+   "kind": "MATCH",
+   "was": "OpenAI",
+   "now": "OpenAI",
+   "was_correct": true,
+   "now_correct": true,
+   "latency_s": 1.756
+  },
+  {
+   "qid": "q2321",
+   "kind": "MATCH",
+   "was": "Insufficient information.",
+   "now": "Insufficient information.",
+   "was_correct": false,
+   "now_correct": false,
+   "latency_s": 1.237
+  },
+  {
+   "qid": "q0461",
+   "kind": "MATCH",
+   "was": "Insufficient information.",
+   "now": "Insufficient information.",
+   "was_correct": false,
+   "now_correct": false,
+   "latency_s": 1.235
+  },
+  {
+   "qid": "q2465",
+   "kind": "MATCH",
+   "was": "Insufficient information.",
+   "now": "Insufficient information.",
+   "was_correct": true,
+   "now_correct": true,
+   "latency_s": 1.514
+  },
+  {
+   "qid": "q1183",
+   "kind": "MATCH",
+   "was": "Google",
+   "now": "Google",
+   "was_correct": true,
+   "now_correct": true,
+   "latency_s": 1.021
+  }
+ ]
+}

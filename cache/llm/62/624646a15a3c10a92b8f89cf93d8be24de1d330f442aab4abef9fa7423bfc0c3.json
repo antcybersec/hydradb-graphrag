@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"Based on the graph facts, TechCrunch and The Age mention Google in connection with publishers and search changes.\",\n  \"answer\": \"Google\",\n  \"citations\": []\n}", "usage": {"in": 4013, "out": 45, "usd": 0.0013164, "latency_s": 1.306, "model": "gemini-3.5-flash-lite"}}

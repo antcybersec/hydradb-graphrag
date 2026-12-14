@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The evidence does not provide a TechCrunch article from October 7, 2023. Therefore, there is insufficient information to evaluate consistency between reports.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3505, "out": 57, "usd": 0.001194, "latency_s": 0.909, "model": "gemini-3.5-flash-lite"}}

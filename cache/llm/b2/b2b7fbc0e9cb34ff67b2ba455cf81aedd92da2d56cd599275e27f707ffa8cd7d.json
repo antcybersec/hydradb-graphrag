@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence does not contain any information about Smriti Mandhana or her jersey number.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3650, "out": 43, "usd": 0.0012025, "latency_s": 1.331, "model": "gemini-3.1-flash-lite"}}

@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence does not contain any information about Ekta Bisht, her jersey number, or her bowling performance. Therefore, the information is insufficient.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3852, "out": 55, "usd": 0.0012931, "latency_s": 0.952, "model": "gemini-3.1-flash-lite"}}

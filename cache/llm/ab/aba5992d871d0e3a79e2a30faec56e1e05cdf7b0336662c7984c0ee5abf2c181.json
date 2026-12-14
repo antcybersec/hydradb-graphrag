@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided text contains no articles from Bloomberg or Reuters, and offers no details regarding Panasonic's financial or technological strategies.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3943, "out": 49, "usd": 0.0013054, "latency_s": 1.372, "model": "gemini-3.5-flash-lite"}}

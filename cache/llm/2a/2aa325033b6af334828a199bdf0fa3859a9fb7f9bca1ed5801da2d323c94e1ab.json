@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"Both the Polygon and Engadget articles state that the Steam Deck OLED will be available for purchase on November 16.\",\n  \"answer\": \"Yes\",\n  \"citations\": [\n    \"a0524:c06\",\n    \"a0354:c08\"\n  ]\n}", "usage": {"in": 3187, "out": 78, "usd": 0.0011511, "latency_s": 2.433, "model": "gemini-3.1-flash-lite"}}

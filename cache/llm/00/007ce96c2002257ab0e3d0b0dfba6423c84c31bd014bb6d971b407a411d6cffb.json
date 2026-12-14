@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"Meta CEO Mark Zuckerberg's first name begins with 'M', and Meta is heavily investing in the Metaverse (or mixed reality), starting with 'M'.\",\n  \"answer\": \"M\",\n  \"citations\": []\n}", "usage": {"in": 3909, "out": 56, "usd": 0.0013127, "latency_s": 1.637, "model": "gemini-3.5-flash-lite"}}

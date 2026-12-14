@@ -15,12 +15,34 @@ SelfGraph 0.3.0 turns the text into the graph.
 
 | system | n | comparison | inference | temporal | null | mean | **pop-weighted** | official metric | evidence recall | tokens/q | $/q | latency p50 | graph ms/q |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| rag | 226 | 33.9% | 86.4% | 29.1% | 100.0% | 62.8% | **57.4%** | 63.7% | 61.0% | 3,473 | $0.00123 | 0.95s | 0 |
+| rag | 300 | 38.7% | 85.3% | 34.7% | 100.0% | 64.7% | **59.9%** | 65.7% | 62.3% | 3,465 | $0.00123 | 0.97s | 0 |
+| graphrag | 300 | 45.3% | 80.0% | 36.0% | 97.3% | 64.7% | **60.4%** | 65.3% | 50.3% | 4,054 | $0.00143 | 17.75s | 16146 |
 | agent | 300 | 58.7% | 88.0% | 61.3% | 100.0% | 77.0% | **73.5%** | 78.0% | 80.2% | 3,039 | $0.00109 | 0.99s | 24 |
 
 Latency is model time plus graph time as recorded when the call was made (cached reruns replay the recorded figures). Cost at the rates in `.env`. Official metric = MultiHop-RAG's `has_intersection` (any shared word), shown for comparability with published numbers.
 
-Majority-class floor on this sample: answering "Yes" to everything scores 27.9% strict.
+Majority-class floor on this sample: answering "Yes" to everything scores 29.0% strict.
+
+- Agent minus rag, pop-weighted strict: **+13.6 points**, 95% paired bootstrap interval +8.1 to +19.2 (2,000 resamples within each type).
+- Agent minus graphrag, pop-weighted strict: **+13.1 points**, 95% paired bootstrap interval +6.7 to +19.4 (2,000 resamples within each type).
+- Live re-ask of 40 rag prompts (cache bypassed): 37 gave the same answer, 3 a different one, 1 flipped between right and wrong.
+
+#### Same frozen code, second model
+
+### MultiHop-RAG, `eval` sample — strict accuracy (normalized exact match) — `results/gemini-3.1-flash-lite`
+
+| system | n | comparison | inference | temporal | null | mean | **pop-weighted** | official metric | evidence recall | tokens/q | $/q | latency p50 | graph ms/q |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| rag | 299 | 40.0% | 82.7% | 45.9% | 96.0% | 66.2% | **61.6%** | 66.2% | 62.5% | 3,491 | $0.00128 | 1.59s | 0 |
+| agent | 299 | 53.3% | 82.7% | 62.2% | 100.0% | 74.6% | **70.2%** | 74.9% | 80.1% | 3,052 | $0.00108 | 1.44s | 15 |
+
+Not every system finished: rows are restricted to the 299 questions all of them answered.
+
+Latency is model time plus graph time as recorded when the call was made (cached reruns replay the recorded figures). Cost at the rates in `.env`. Official metric = MultiHop-RAG's `has_intersection` (any shared word), shown for comparability with published numbers.
+
+Majority-class floor on this sample: answering "Yes" to everything scores 28.8% strict.
+
+- Agent minus rag, pop-weighted strict: **+8.6 points**, 95% paired bootstrap interval +3.8 to +13.5 (2,000 resamples within each type).
 
 ### Evidence recall, all 2,556 questions (no LLM)
 
@@ -74,7 +96,8 @@ Stated up front, because a judge will check:
 Three systems, one model, temperature 0, one call per question each. The eval sample runs on
 `gemini-3.5-flash-lite`; the composer was tuned on the dev slice with `gemini-3.1-flash-lite`, whose free
 daily quota (~500 requests) ran out 59 questions into the eval — those 59 answers are kept in
-`results/runs/v3-frozen/`. Tuning on one model and reporting on another is the opposite of overfitting to it.
+`results/runs/v3-frozen/`. Tuning on one model and reporting on another is the opposite of overfitting to it. After its quota reset, the same frozen code ran on the whole eval sample on `gemini-3.1-flash-lite` too
+(`results/gemini-3.1-flash-lite/`); that table is printed under the main one.
 
 | | evidence selection | everything else |
 |---|---|---|
@@ -83,7 +106,7 @@ daily quota (~500 requests) ran out 59 questions into the eval — those 59 answ
 | `agent` | publishers and dates matched in code against Publisher/Article nodes; PUBLISHED_BY edges; vector search restricted to the named publishers' articles | shared |
 
 **About `graphrag`'s latency.** On SelfGraph 0.3.0 (the PyPI release we pin), `retrieve()` seeds by reading and
-BM25-scoring every entity in the namespace on every query — 55,820 here — which is where its ~15 s/question and
+BM25-scoring every entity in the namespace on every query — 55,820 here — which is where its 15–16 s/question and
 HydraDB's jump to 1.09 GiB come from. Upstream fixed this on `main` with a cached seed index
 ([selfgraph#1056](https://github.com/hydra-db/selfgraph/issues/1056)), not yet released at the time of writing.
 The index scores exactly as the full scan does, so `graphrag`'s recall and accuracy stand; its latency column
@@ -125,6 +148,9 @@ Put `GOOGLE_API_KEY` in `.env` (see `.env.example`). `.env` is gitignored.
 - `v1-strict-prompt/`: the composer refused whenever evidence was incomplete (dev: agent 68.6%, RAG 52.3%).
 - `v2-relaxed-refusal/`: fixed over-refusal, but answered "consistent" to yes/no questions (dev: 83.6% vs 59.6%).
 - `v3-frozen/`: the evaluated code, its hashes, and 59 eval answers on `gemini-3.1-flash-lite` before its free quota ran out.
+- **Not run: the agent's live re-ask.** `make repro` re-asks 40 prompts with the cache bypassed. RAG's ran (37 of 40
+  identical, 1 flipped between right and wrong). The agent's hit the free daily quota, and the next reset falls after
+  the deadline. Its range comes only from the paired bootstrap printed under the results.
 - `v3-local-qwen3-8b-oom/`: the same code on a local model via `make eval-local`; stopped after 35 answers under memory pressure.
 
 ## Layout

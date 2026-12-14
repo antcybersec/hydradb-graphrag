@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"Insufficient information is available in the provided text to connect Ellie Leach's character to a storyline covered by the Guardian.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3843, "out": 48, "usd": 0.0012729, "latency_s": 0.931, "model": "gemini-3.5-flash-lite"}}

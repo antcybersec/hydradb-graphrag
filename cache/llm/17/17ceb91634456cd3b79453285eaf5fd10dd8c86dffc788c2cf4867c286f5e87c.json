@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The prompt asks for Insufficient information because there is no evidence from a Bloomberg article about Apple's financial performance.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3353, "out": 48, "usd": 0.0011259, "latency_s": 0.847, "model": "gemini-3.5-flash-lite"}}

@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence does not contain any articles from BBC News or Bloomberg, nor does it mention M-KOPA or its products.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3150, "out": 51, "usd": 0.0010725, "latency_s": 3.824, "model": "gemini-3.1-flash-lite"}}

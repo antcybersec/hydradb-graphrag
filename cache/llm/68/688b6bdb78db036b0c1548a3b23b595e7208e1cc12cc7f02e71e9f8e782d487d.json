@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence does not contain any information regarding the mayor of Cancun, tourism statistics for Cancun, or any New York Times or The Guardian articles.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3303, "out": 54, "usd": 0.0011259, "latency_s": 2.516, "model": "gemini-3.1-flash-lite"}}

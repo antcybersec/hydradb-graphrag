@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The question asks about The New York Times, but no evidence block comes from that publisher. Therefore, insufficient information applies.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 4150, "out": 49, "usd": 0.0013675, "latency_s": 1.015, "model": "gemini-3.5-flash-lite"}}

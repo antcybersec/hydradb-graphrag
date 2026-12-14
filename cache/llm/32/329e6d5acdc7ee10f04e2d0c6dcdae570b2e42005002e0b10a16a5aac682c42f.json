@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The evidence shows that the Sydney Swans moved into eighth spot by the end of the regular season, meaning there was a change in their ranking.\",\n  \"answer\": \"No\",\n  \"citations\": [\n    \"sv:bd85d728bb61a29c914ce314\"\n  ]\n}", "usage": {"in": 4082, "out": 82, "usd": 0.0014296, "latency_s": 1.108, "model": "gemini-3.5-flash-lite"}}

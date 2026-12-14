@@ -2,12 +2,34 @@
 
 | system | n | comparison | inference | temporal | null | mean | **pop-weighted** | official metric | evidence recall | tokens/q | $/q | latency p50 | graph ms/q |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| rag | 226 | 33.9% | 86.4% | 29.1% | 100.0% | 62.8% | **57.4%** | 63.7% | 61.0% | 3,473 | $0.00123 | 0.95s | 0 |
+| rag | 300 | 38.7% | 85.3% | 34.7% | 100.0% | 64.7% | **59.9%** | 65.7% | 62.3% | 3,465 | $0.00123 | 0.97s | 0 |
+| graphrag | 300 | 45.3% | 80.0% | 36.0% | 97.3% | 64.7% | **60.4%** | 65.3% | 50.3% | 4,054 | $0.00143 | 17.75s | 16146 |
 | agent | 300 | 58.7% | 88.0% | 61.3% | 100.0% | 77.0% | **73.5%** | 78.0% | 80.2% | 3,039 | $0.00109 | 0.99s | 24 |
 
 Latency is model time plus graph time as recorded when the call was made (cached reruns replay the recorded figures). Cost at the rates in `.env`. Official metric = MultiHop-RAG's `has_intersection` (any shared word), shown for comparability with published numbers.
 
-Majority-class floor on this sample: answering "Yes" to everything scores 27.9% strict.
+Majority-class floor on this sample: answering "Yes" to everything scores 29.0% strict.
+
+- Agent minus rag, pop-weighted strict: **+13.6 points**, 95% paired bootstrap interval +8.1 to +19.2 (2,000 resamples within each type).
+- Agent minus graphrag, pop-weighted strict: **+13.1 points**, 95% paired bootstrap interval +6.7 to +19.4 (2,000 resamples within each type).
+- Live re-ask of 40 rag prompts (cache bypassed): 37 gave the same answer, 3 a different one, 1 flipped between right and wrong.
+
+#### Same frozen code, second model
+
+### MultiHop-RAG, `eval` sample — strict accuracy (normalized exact match) — `results/gemini-3.1-flash-lite`
+
+| system | n | comparison | inference | temporal | null | mean | **pop-weighted** | official metric | evidence recall | tokens/q | $/q | latency p50 | graph ms/q |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| rag | 299 | 40.0% | 82.7% | 45.9% | 96.0% | 66.2% | **61.6%** | 66.2% | 62.5% | 3,491 | $0.00128 | 1.59s | 0 |
+| agent | 299 | 53.3% | 82.7% | 62.2% | 100.0% | 74.6% | **70.2%** | 74.9% | 80.1% | 3,052 | $0.00108 | 1.44s | 15 |
+
+Not every system finished: rows are restricted to the 299 questions all of them answered.
+
+Latency is model time plus graph time as recorded when the call was made (cached reruns replay the recorded figures). Cost at the rates in `.env`. Official metric = MultiHop-RAG's `has_intersection` (any shared word), shown for comparability with published numbers.
+
+Majority-class floor on this sample: answering "Yes" to everything scores 28.8% strict.
+
+- Agent minus rag, pop-weighted strict: **+8.6 points**, 95% paired bootstrap interval +3.8 to +13.5 (2,000 resamples within each type).
 
 ### Evidence recall, all 2,556 questions (no LLM)
 

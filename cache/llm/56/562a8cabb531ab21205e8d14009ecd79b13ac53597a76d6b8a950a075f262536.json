@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The question asks for insufficient information since no evidence blocks are provided from either Bloomberg or Reuters.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3953, "out": 43, "usd": 0.0012933999999999999, "latency_s": 0.946, "model": "gemini-3.5-flash-lite"}}

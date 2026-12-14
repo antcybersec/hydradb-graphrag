@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The evidence contains no mention of The Age or DeepMind, making comparison impossible.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3845, "out": 41, "usd": 0.001256, "latency_s": 1.181, "model": "gemini-3.5-flash-lite"}}

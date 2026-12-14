@@ -1,11 +1,4 @@
-<!--
-DRAFT for the X article. Every number comes from results/; nothing here is typed from memory.
-PENDING before posting (fill from results/report_eval.md after the eval finishes):
-  - vector RAG accuracy row (currently 226/300 answered)
-  - SelfGraph retrieve() accuracy row (answers not yet run)
-  - run-to-run spread from results/repro_*.json
-Delete this comment before posting.
--->
+<!-- DRAFT for the X article. Every number is copied from results/report_eval.md; regenerate that first and re-check before posting. -->
 
 # The graph found less than vector search. Asking it a specific question found 30% more.
 
@@ -28,17 +21,17 @@ Then I picked a buyer, because a benchmark win nobody pays for is a hobby: **adv
 
 | | accuracy | comparison | temporal | inference | evidence recall | $/q | graph ms/q |
 |---|---|---|---|---|---|---|---|
-| vector RAG | PENDING | PENDING | PENDING | PENDING | 62.3% | PENDING | — |
-| SelfGraph `retrieve()` | PENDING | PENDING | PENDING | PENDING | 50.3% | PENDING | 15,400 |
-| **graph agent** | **73.5%** | **58.7%** | **61.3%** | 88.0% | **80.2%** | $0.00109 | **7** |
+| vector RAG | 59.9% | 38.7% | 34.7% | 85.3% | 62.3% | $0.00123 | — |
+| SelfGraph `retrieve()` | 60.4% | 45.3% | 36.0% | 80.0% | 50.3% | $0.00143 | 16,100 |
+| **graph agent** | **73.5%** | **58.7%** | **61.3%** | **88.0%** | **80.2%** | **$0.00109** | **24** |
 
-Read the evidence-recall column first. It needs no LLM, so it is the cleanest number in the post: of the articles the gold answer cites, what share ended up in front of the model?
+The agent's lead is **+13.6 points over vector RAG (95% paired bootstrap interval +8.1 to +19.2)** and **+13.1 over SelfGraph's retriever (+6.7 to +19.4)**. Read the evidence-recall column next. It needs no LLM, so it is the cleanest number in the post: of the articles the gold answer cites, what share ended up in front of the model?
 
 The same graph, read two ways, gave 50% and 80%.
 
 ## A graph alone is not a retrieval strategy
 
-The middle row is the one I didn't expect. SelfGraph's generic `retrieve()` runs over the same HydraDB graph the agent uses, with a 3,200-token budget, about what RAG's ten chunks cost. It found **less** of the gold evidence than plain vector search, and took 15 seconds a question to do it. (The 15 seconds is a 0.3.0 artifact: seeding re-reads every entity on each query. Upstream already fixed it on `main` with a cached index, [selfgraph#1056](https://github.com/hydra-db/selfgraph/issues/1056), and the index scores exactly as the scan does, so the recall number stands.)
+The middle row is the one I didn't expect. SelfGraph's generic `retrieve()` runs over the same HydraDB graph the agent uses, with a 3,200-token budget, about what RAG's ten chunks cost. It found **less** of the gold evidence than plain vector search, and took 16 seconds a question to do it. Its accuracy still landed level with RAG (60.4% vs 59.9%), because the graph facts it adds help on comparison questions (45.3% vs 38.7%). But it needed 17% more tokens and cost more per question. (The 16 seconds is a 0.3.0 artifact: seeding re-reads every entity on each query. Upstream already fixed it on `main` with a cached index, [selfgraph#1056](https://github.com/hydra-db/selfgraph/issues/1056), and the index scores exactly as the scan does, so the recall number stands.)
 
 There is a fair reason, and I want it stated before anyone reads the row as a knock on SelfGraph. I built the graph with spaCy extraction, not an LLM: 55,820 entities, 33,904 mentions and only 6,534 typed relations across 609 articles, in 37 minutes with zero model calls. A generic retriever leans on relations, and mine are thin. LLM extraction would very likely close part of that gap. It would also have cost thousands of calls I didn't have on a free key.
 
@@ -54,11 +47,11 @@ Nothing clever. The plan is made in code, before any model sees anything:
 4. **Only then, vector search**, restricted to the named publishers' articles before it falls back to the whole corpus.
 5. **Order is computed, not guessed.** "Article A (Oct 14) was published before article B (Dec 2)" goes to the model as a fact, under a heading that says the code computed it.
 
-Every graph call is traced by name. A whole question takes 7 ms of graph time. HydraDB serves it from 222 MiB of memory: 9 MiB cold, with the 379 MB store sitting on disk. The single generic `retrieve()` I ran while measuring pushed it to 1.09 GiB.
+Every graph call is traced by name. Choosing the evidence takes 7 ms of graph time, and the whole answer path 24 ms, against about a second of model time. HydraDB serves it from 222 MiB of memory: 9 MiB cold, with the 379 MB store sitting on disk. The single generic `retrieve()` I ran while measuring pushed it to 1.09 GiB.
 
 ## A refusal should cost nothing
 
-If a question names an outlet with no Publisher node, the agent doesn't ask the model. It refuses in code, with the empty lookup as its evidence. That stops 57% of unanswerable questions across all 2,556 before a single token is spent. It wrongly refused 5 of the 2,255 answerable ones.
+If a question names an outlet with no Publisher node, the agent doesn't ask the model. It refuses in code, with the empty lookup as its evidence. That stops 57% of unanswerable questions across all 2,556 before a single token is spent. It wrongly refused 5 of the 2,255 answerable ones. (Both figures are in-sample: see the leak below.)
 
 For a compliance buyer this is the row that matters. "Insufficient information, and here is the empty lookup" is an audit trail. A fluent paragraph sourced to a CNN report that doesn't exist is a finding against you.
 
@@ -71,13 +64,14 @@ All three are in `results/runs/` with their own notes:
 - **v3, frozen:** stances are compared first, then the question is answered as asked. Prompt and agent were hashed and frozen before any eval answer was generated.
 - **A leak I found afterwards:** I tuned the outlet-refusal rule by reading its false positives across all 2,556 questions' type labels (null or not), so the eval questions were in that set. It touches accuracy only through refusals: on the eval sample it refused 49 unanswerable questions and 1 answerable one, which was scored wrong. Its refusal figures are in-sample, and the README says so.
 
-And one I didn't choose. The eval started on `gemini-3.1-flash-lite`, and the free quota ran out after 59 answers. Everything you see ran on `3.5-flash-lite`. The 59 earlier answers are kept, labelled, next to the rest: 64.8% weighted, on a model I never tuned for.
+And one I didn't choose. I tuned on `gemini-3.1-flash-lite`, and the eval started there too. The free quota ran out after 59 answers, so the headline table ran on `3.5-flash-lite`, a model I never tuned for. When the 3.1 quota reset I ran both systems on the whole sample with it as well: **agent 70.2% vs RAG 61.6%** on the 299 questions both finished. Same direction, smaller gap, and the same shape: a tie on inference, the gain on comparison and temporal questions.
 
 ## What it doesn't do
 
-- **Inference is a tie.** When the question names its subject, vector search finds it too (88.0% vs PENDING). The graph earns its keep when the question names *sources* and *dates*, not things.
+- **Inference is a tie.** When the question names its subject, vector search finds it too (88.0% vs 85.3%). The graph earns its keep when the question names *sources* and *dates*, not things.
 - **Comparison is still only 58.7%.** Recall on those questions is 83.6%, so the evidence is mostly there and the model still misreads stances. That's the next problem, and it's a prompt problem, not a graph one.
-- **One benchmark, one news period, 300 questions.** The ranges are in the report. Read them before you quote the headline.
+- **One benchmark, one news period, 300 questions.** The intervals above are the honest size of the claim: the agent's lead could be as small as 8 points or as large as 19.
+- **I only re-asked one system live.** With the cache bypassed, 37 of 40 RAG prompts came back with the same answer, and 1 flipped between right and wrong. The agent's re-ask hit the free daily quota, and the next reset falls after the deadline. So run-to-run noise is measured for RAG only.
 
 ## Reproduce it
 

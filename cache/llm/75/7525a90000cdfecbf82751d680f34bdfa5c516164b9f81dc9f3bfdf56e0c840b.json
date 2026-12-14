@@ -1,0 +1,1 @@
+{"text": "{\n  \"reasoning\": \"The provided evidence does not contain any information about Anthony Melone, a TechCrunch article, or a Wall Street Journal article mentioning his roles.\",\n  \"answer\": \"Insufficient information.\",\n  \"citations\": []\n}", "usage": {"in": 3947, "out": 53, "usd": 0.0013166, "latency_s": 1.154, "model": "gemini-3.5-flash-lite"}}
