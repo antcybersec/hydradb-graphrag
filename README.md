@@ -145,7 +145,14 @@ make test
 Every answer is cached under `cache/llm/` keyed by model, prompt and schema, so `make eval` from the cache
 reproduces every figure at zero cost. `FRESH=1 make eval` re-asks the model and re-measures latency.
 
-Put `GOOGLE_API_KEY` in `.env` (see `.env.example`). `.env` is gitignored.
+A key is needed only to ask something new: put `GOOGLE_API_KEY` in `.env` (see `.env.example`); `.env` is gitignored.
+
+**Checked from a clean clone (2026-12-14):** a fresh `gh repo clone`, no `.env`, the committed answer files deleted,
+then the commands above on the Mac mini. Embeddings came back bit-identical. The graph rebuilt with the same counts
+(609 articles, 55,820 entities, 6,534 relations, 33,904 mentions; 38 min, zero LLM calls). All 1,498 answers across
+both models matched the committed ones field for field: answer, score, evidence recall, chunks, tokens, reasoning.
+Only timings moved (agent graph time 24 → 9 ms per question, `graphrag` 16 → 20 s), so read the timing columns as
+one run's measurement. `make eval` took 2 h 24 min, almost all of it `graphrag`'s uncached `retrieve()` calls.
 
 ## Runs we kept, including the bad ones
 

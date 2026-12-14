@@ -31,7 +31,7 @@ The same graph, read two ways, gave 50% and 80%.
 
 ## A graph alone is not a retrieval strategy
 
-The middle row is the one I didn't expect. SelfGraph's generic `retrieve()` runs over the same HydraDB graph the agent uses, with a 3,200-token budget, about what RAG's ten chunks cost. It found **less** of the gold evidence than plain vector search, and took 16 seconds a question to do it. Its accuracy still landed level with RAG (60.4% vs 59.9%), because the graph facts it adds help on comparison questions (45.3% vs 38.7%). But it needed 17% more tokens and cost more per question. (The 16 seconds is a 0.3.0 artifact: seeding re-reads every entity on each query. Upstream already fixed it on `main` with a cached index, [selfgraph#1056](https://github.com/hydra-db/selfgraph/issues/1056), and the index scores exactly as the scan does, so the recall number stands.)
+The middle row is the one I didn't expect. SelfGraph's generic `retrieve()` runs over the same HydraDB graph the agent uses, with a 3,200-token budget, about what RAG's ten chunks cost. It found **less** of the gold evidence than plain vector search, and took 16–20 seconds a question to do it. Its accuracy still landed level with RAG (60.4% vs 59.9%), because the graph facts it adds help on comparison questions (45.3% vs 38.7%). But it needed 17% more tokens and cost more per question. (Those seconds are a 0.3.0 artifact: seeding re-reads every entity on each query. Upstream already fixed it on `main` with a cached index, [selfgraph#1056](https://github.com/hydra-db/selfgraph/issues/1056), and the index scores exactly as the scan does, so the recall number stands.)
 
 There is a fair reason, and I want it stated before anyone reads the row as a knock on SelfGraph. I built the graph with spaCy extraction, not an LLM: 55,820 entities, 33,904 mentions and only 6,534 typed relations across 609 articles, in 37 minutes with zero model calls. A generic retriever leans on relations, and mine are thin. LLM extraction would very likely close part of that gap. It would also have cost thousands of calls I didn't have on a free key.
 
@@ -47,7 +47,7 @@ Nothing clever. The plan is made in code, before any model sees anything:
 4. **Only then, vector search**, restricted to the named publishers' articles before it falls back to the whole corpus.
 5. **Order is computed, not guessed.** "Article A (Oct 14) was published before article B (Dec 2)" goes to the model as a fact, under a heading that says the code computed it.
 
-Every graph call is traced by name. Choosing the evidence takes 7 ms of graph time, and the whole answer path 24 ms, against about a second of model time. HydraDB serves it from 222 MiB of memory: 9 MiB cold, with the 379 MB store sitting on disk. The single generic `retrieve()` I ran while measuring pushed it to 1.09 GiB.
+Every graph call is traced by name. Choosing the evidence takes 7–9 ms of graph time, and the whole answer path 9–24 ms across two full runs, against about a second of model time. HydraDB serves it from 222 MiB of memory: 9 MiB cold, with the 379 MB store sitting on disk. The single generic `retrieve()` I ran while measuring pushed it to 1.09 GiB.
 
 ## A refusal should cost nothing
 
@@ -79,6 +79,6 @@ And one I didn't choose. I tuned on `gemini-3.1-flash-lite`, and the eval starte
 git clone … && cd … && make setup && make eval
 ```
 
-The LLM cache ships with the repo, so `make eval` reruns every number for $0. `FRESH=1 make eval` asks the model again.
+The LLM cache ships with the repo, so `make eval` reruns every number for $0 with no API key. I checked: a fresh clone with no `.env` rebuilt the embeddings and the graph from scratch, and all 1,498 answers came back identical. Only the timings moved. `FRESH=1 make eval` asks the model again.
 
 *Repo · answer files · report · failed runs: [links]*

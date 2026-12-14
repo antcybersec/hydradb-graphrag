@@ -59,7 +59,7 @@ weighted back to the full 2,556 mix. Source: `results/report_eval.md`.
 | all gold articles found | **57.3%** | 32.0% | 20.4% |
 | tokens / question | **3,039** | 3,465 | 4,054 |
 | $ / question | **$0.00109** | $0.00123 | $0.00143 |
-| graph time / question | 24 ms | — | 16,146 ms |
+| graph time / question (two full runs) | 9–24 ms | — | 16–20 s |
 
 The same frozen code on a second model (`gemini-3.1-flash-lite`, 299 questions both systems answered): agent 70.2% vs
 vector RAG 61.6%, lead +8.6 (+3.8 to +13.5).
@@ -68,7 +68,7 @@ What this means for the buyer:
 
 - **The gain is where the analyst's judgement is.** Comparison and temporal questions gain 20–27 points. Single-subject
   lookups ("who is this about") are close to a tie — vector search is fine when the question names its subject.
-- **The graph is not the cost.** 24 ms of graph time per answered question (7 ms for selection alone) against ~1 s of model time. The agent is also *cheaper* than RAG
+- **The graph is not the cost.** 9–24 ms of graph time per answered question across two full runs against ~1 s of model time. The agent is also *cheaper* than RAG
   because it sends fewer, better-chosen tokens.
 - **A refusal costs nothing.** 57% of unanswerable questions across all 2,556 (65% on the eval sample) are refused in
   code before any model call, from an empty publisher lookup. False refusals on answerable questions: 5 of 2,255.
