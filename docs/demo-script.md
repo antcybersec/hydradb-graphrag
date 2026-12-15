@@ -3,12 +3,28 @@
 *Every number on screen comes from `results/`. Before recording, close every terminal and editor that has `.env`
 open, and don't `cat .env` on camera. The UI never reads `.env`.*
 
-**Setup:** `make ui`, then open http://localhost:8501. The sidebar sample is `eval`. Terminal font large. Browser at
+**Setup:** `make app` (the product, port 8501) and `make ui` (the benchmark viewer, opens on 8502). The sidebar sample is `eval`. Terminal font large. Browser at
 100% zoom.
 
 ---
 
-### 0:00–0:20 · The claim
+### 0:00–0:45 · The product (open `make app`, tab "Screen a subject")
+
+**Screen:** type `Sam Bankman-Fried`.
+
+> "This is a screening desk for a KYC analyst. I type a name. HydraDB finds the person, follows the MENTIONS edges,
+> and lists 15 articles from 5 outlets, by date, with links. The slider shows what was on file on any given day.
+> Below that, the graph shows who else those articles name: FTX, Caroline Ellison, Alameda Research, Gary Wang, the
+> SEC. That's the associate network an analyst checks next, and a vector index can't produce it. No model was
+> called; it took under a second."
+
+Switch to tab **Ask with sources**, keep **q0308**, click **Run the agent live**:
+
+> "Ask a question and the agent runs live on the graph. Here's its plan, every graph call with rows and
+> milliseconds, the evidence with the cited chunks first, and the answer. Export case file saves the whole path as
+> a JSON audit trail for the alert."
+
+### 0:45–1:00 · The claim (switch to `make ui`)
 
 **Screen:** UI title and the "How it scored" chart.
 

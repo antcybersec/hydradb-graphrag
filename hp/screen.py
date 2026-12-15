@@ -46,7 +46,18 @@ async def _screen(name: str):
             p = a.properties
             arts.append({"date": p["date"], "outlet": p["source"], "title": p["title"], "url": p["url"],
                          "category": p.get("category", ""), "article": r.from_entity})
-        out.append({"id": e.id, "type": e.type, "name": e.name, "score": m.score, "articles": arts})
+        co = {}
+        for r in rows[:60]:  # associates: who else the same articles name (MENTIONS out of each article)
+            page = await g.relations.list(type="MENTIONS", from_entity=r.from_entity, limit=200)
+            for x in page.items:
+                if x.to_entity != e.id and x.to_entity.split(":")[0] in ("person", "organization"):
+                    co[x.to_entity] = co.get(x.to_entity, 0) + 1
+        top = sorted(co.items(), key=lambda kv: -kv[1])[:16]
+        norm = lambda x: x.lower().replace("’s", "").replace("'s", "").strip()
+        names = {k: (await g.entities.get(k)).name for k, _ in top}
+        top = [(k, n) for k, n in top if norm(names[k]) not in norm(e.name)]  # the subject's own aliases
+        out.append({"id": e.id, "type": e.type, "name": e.name, "score": m.score, "articles": arts,
+                    "associates": [{"named alongside": names[k], "id": k, "shared articles": n} for k, n in top]})
     return out
 
 
@@ -77,8 +88,13 @@ with tab1:
                 c1.dataframe(seen[["date", "outlet", "title", "url"]], hide_index=True, width="stretch",
                              column_config={"url": st.column_config.LinkColumn("source")})
                 c2.bar_chart(seen.groupby("outlet").size().sort_values(ascending=False), horizontal=True)
+                if e["associates"]:
+                    st.markdown("**named alongside them** (people and organizations in the same articles; spaCy "
+                                "extraction, so a short name like “Ellison” is not yet merged with its full form)")
+                    st.dataframe(pd.DataFrame(e["associates"]), hide_index=True, width="stretch")
                 st.caption(f"graph reads: entities.find → relations.list(type=MENTIONS, to_entity={e['id']}) → "
-                           f"entities.get × {len(df)}. Dates come from Article nodes, not from a model.")
+                           f"entities.get × {len(df)} → relations.list(type=MENTIONS, from_entity=each article) for associates. "
+                           "Dates come from Article nodes, not from a model.")
 
 with tab2:
     qs = {q["qid"]: q for q in sample("eval")}

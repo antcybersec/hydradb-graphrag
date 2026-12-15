@@ -78,6 +78,8 @@ Evidence recall on this sample, from the answer files (no LLM involved in the me
   (`entities.find`), follows its `MENTIONS` edges to every article, and lists them by date and outlet, with links.
   An *as the record stood on* slider shows what was on file on any day. Pure graph reads, no model, under a second.
   No hit means no entity in the graph, and the desk says so.
+  Under the hits, **named alongside them**: the people and organizations those same articles name (MENTIONS
+  edges back out of each article), which is the associate network a vector index cannot produce.
 - **Ask with sources.** The agent runs live: its plan (outlets and dates found in code), every graph call with
   rows and milliseconds, the evidence the model saw with the cited chunks first, facts computed in code, and the
   answer. *Export case file* saves it all as a JSON audit trail an analyst can attach to the alert.

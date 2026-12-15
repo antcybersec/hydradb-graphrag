@@ -5,6 +5,14 @@
 **Industry:** news & intel. Buyer: KYC/AML adverse-media screening teams (`docs/gtm.md`)
 **Benchmark:** MultiHop-RAG (609 news articles, 2,556 questions, gold answers and gold evidence)
 
+## The product (`make app`)
+
+A screening desk, live on HydraDB:
+- **Screen a subject.** Name → entity → every article that mentions it, by outlet and date, as the record stood on
+  any day → the people and organizations named alongside them. Graph reads only, no model, under a second.
+- **Ask with sources.** The agent's plan, its graph calls, the evidence, the facts computed in code, the citations,
+  and the answer, with a JSON case file to export for the audit trail.
+
 ## Result (300-question stratified eval sample, `gemini-3.5-flash-lite` for every system, strict exact match)
 
 | | accuracy (pop-weighted) | evidence recall | $/question | graph time/question |
