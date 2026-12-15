@@ -16,7 +16,7 @@ SAMPLE  := $(if $(FULL),full,eval)
 export HF_HUB_OFFLINE ?= 1
 export PYTHONPATH := .
 
-.PHONY: setup data index graph db-up db-down eval eval-local answers recall report dev test clean-graph ui repro
+.PHONY: setup data index graph db-up db-down eval eval-local answers recall report dev test clean-graph ui app repro
 
 setup:
 	uv venv -q -p 3.12 .venv
@@ -90,6 +90,10 @@ clean-graph:
 
 ui:
 	$(PY) -m streamlit run hp/ui.py
+
+# the product: the screening desk, live on HydraDB
+app: graph db-up
+	$(PY) -m streamlit run hp/screen.py
 
 repro:
 	$(PY) -m hp.repro --system agent --sample $(SAMPLE) --n 40
